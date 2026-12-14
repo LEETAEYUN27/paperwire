@@ -1,0 +1,3270 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T00:51+09:00",
+ "stats": {
+  "collected": 2047,
+  "screened": 1813,
+  "published": 98,
+  "by_source": {
+   "biorxiv": 17,
+   "arXiv": 896,
+   "OpenAlex": 1134
+  }
+ },
+ "sectors": {
+  "ai": "AI·컴퓨팅",
+  "robotics": "로보틱스·자율주행",
+  "semi": "반도체·전자",
+  "energy": "에너지·배터리",
+  "materials": "소재·화학",
+  "mobility": "모빌리티·기계·제조",
+  "bio": "바이오·제약",
+  "medical": "의학·헬스케어",
+  "physics": "물리·우주·양자",
+  "climate": "기후·환경·농식품",
+  "econ": "경제·금융",
+  "social": "사회과학·정책",
+  "math": "수학·통계"
+ },
+ "papers": [
+  {
+   "id": "arxiv:2612.18627",
+   "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+   "title_ko": "Lento 1.0: 최소 완전 인터페이스를 통한 실시간 범용 로봇 제어 에이전트 구현",
+   "headline": "최소 완전 에이전트-로봇 인터페이스를 적용한 Lento 1.0이 실시간 범용 로봇 제어 성능을 입증함.",
+   "points": [
+    "연구 배경·목적: 기존 대형 시각-언어 모델(VLM) 기반 로봇 에이전트는 원격 API와 복잡한 연산으로 인해 실시간 제어 속도가 크게 저하되는 한계가 있음",
+    "방법: VLM과 하드웨어 사이의 에이전트-로봇 인터페이스(ARI)의 바이어스-분산 트레이드오프를 분석하여 최소 완전 ARI(Min ARI) 체제를 도출하고, 순수 시뮬레이션 데이터 6.6만 개로 SFT를 수행함",
+    "핵심 결과: 시뮬레이션 및 실제 로봇 테스트에서 기존 오픈소스 RUA를 능가하며 GPT-6 Astra에 준하는 성능을 확보함"
+   ],
+   "impact": "실시간 로봇 제어에서 경량화된 오픈소스 VLM 기반 에이전트의 상용화 가능성을 높임.",
+   "keywords": [
+    "범용 로봇 에이전트",
+    "시각-언어 모델",
+    "로봇 제어 인터페이스"
+   ],
+   "level": "응용연구",
+   "sector": "ai",
+   "score": 7,
+   "hf_upvotes": 50,
+   "venue": "arXiv (cs.RO)",
+   "core": false,
+   "authors": [
+    "Yixian Zhang",
+    "Yi Nie",
+    "Zuojun Li",
+    "Huanming Zhang",
+    "Jing Wei",
+    "Zhipeng Hu"
+   ],
+   "url": "https://arxiv.org/abs/2612.18627",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18985",
+   "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+   "title_ko": "범용 로봇 데이터 플랫폼으로서의 행동 조건부 비디오 월드 모델",
+   "headline": "행동 조건부 비디오 월드 모델인 Echo-RoboWorld가 로봇 사전학습 및 미세조정 데이터 플랫폼으로 기능함을 확인함.",
+   "points": [
+    "연구 배경·목적: 로봇 비디오 데이터에서 명령된 행동이나 작업 성공 여부가 누락되는 문제를 해결하기 위한 범용 데이터 플랫폼 구축을 목적으로 함",
+    "방법: 헤드 카메라 뷰에 동기화된 엔드이펙터 타겟을 투영하여 작업 성공 라벨 없이 완전한 클립과 행동을 쌍으로 묶는 Echo-RoboWorld 플랫폼을 구축함",
+    "핵심 결과: ERWBench 평가에서 종합 점수 75.32점을 기록하며 기존 모델(DreamDojo 58.79점)을 상회하고, 미세조정 시 시뮬레이터 Elo 점수가 52점 상승함"
+   ],
+   "impact": "시뮬레이션과 실제 로봇 환경을 연계하는 효율적인 데이터 합성 및 사전학습 파이프라인을 제공함.",
+   "keywords": [
+    "비디오 월드 모델",
+    "로봇 데이터 플랫폼",
+    "행동 조건부 학습"
+   ],
+   "level": "응용연구",
+   "sector": "ai",
+   "score": 7,
+   "hf_upvotes": 34,
+   "venue": "arXiv (cs.CV)",
+   "core": false,
+   "authors": [
+    "Weiyang Jin",
+    "Haoyu Wu",
+    "Songchun Zhang",
+    "Jun-hao Zhuang",
+    "Yaowei Li",
+    "Zihan Su"
+   ],
+   "url": "https://arxiv.org/abs/2612.18985",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17541",
+   "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+   "title_ko": "통제 불능 파트너의 타이밍 변화에 따른 로봇 정책 벤치마킹 및 개선",
+   "headline": "행동 청킹의 한계를 극복하는 Fermata 기법이 비동기 파트너와 협력하는 로봇의 성공률을 대폭 향상시킴.",
+   "points": [
+    "연구 배경·목적: 인간이나 다른 로봇 등 타이밍이 불규칙한 파트너와 협력하는 로봇 정책의 수행 능력 한계를 분석하고 개선하고자 함",
+    "방법: 두 팔의 타이밍이 다른 bimanual 벤치마크(CollaParte)를 도입하고, 조기 행동 유출을 방지하기 위해 대기 자세 유지 및 마스킹을 적용한 Fermata 방법론을 제안함",
+    "핵심 결과: 8초 동안의 긴 대기 상황에서 물리적 로봇의 작업 성공률이 기존 22%에서 50%로 향상됨"
+   ],
+   "impact": "다중 로봇 또는 인간-로봇 협업 환경에서 실시간 유연성과 안정성을 크게 개선함.",
+   "keywords": [
+    "로봇 협업",
+    "행동 청킹",
+    "정책 벤치마크"
+   ],
+   "level": "응용연구",
+   "sector": "ai",
+   "score": 6,
+   "hf_upvotes": 39,
+   "venue": "arXiv (cs.RO)",
+   "core": false,
+   "authors": [
+    "Hyeongmin Lee",
+    "Seonghu Jeon",
+    "Sunghwan Hong",
+    "Jaeyoon Jung",
+    "Suhwan Choi",
+    "Jin Hyeon Kim"
+   ],
+   "url": "https://arxiv.org/abs/2612.17541",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18128",
+   "title": "VEL: Verifiable Experiential Learning for Recursive Self-Improving Agents",
+   "title_ko": "재귀적 자기 개선 에이전트를 위한 검증 가능한 경험적 학습",
+   "headline": "검증 가능한 진행 보상을 활용하는 VEL 프레임워크가 LLM 에이전트의 에피소드 간 학습 성능을 크게 향상시킴.",
+   "points": [
+    "연구 배경·목적: 장기 작업 수행 LLM 에이전트가 이전 실패와 성공 경험을 추출하여 지속적으로 적응하고 개선하는 경험적 학습 능력을 강화하고자 함",
+    "방법: 동일 작업에 대한 다중 순차 시도를 격리하고, 연속 에피소드 간 검증 가능한 작업 진행 상황 개선을 유도하는 경험 기반 진흥 보상(EGAR) 강화학습 프레임워크인 VEL을 도입함",
+    "핵심 결과: 4개 벤치마크에서 기존 강화학습 및 경험적 학습 베이스라인을 능가하여 1차 시도 대비 3차 시도에서 평균 49.3%의 상대적 성능 향상을 기록함"
+   ],
+   "impact": "자율주행, 복잡한 물류 및 코딩 에이전트의 자가 학습 및 도메인 간 일반화 역량을 강화함.",
+   "keywords": [
+    "경험적 학습",
+    "강화학습",
+    "LLM 에이전트"
+   ],
+   "level": "응용연구",
+   "sector": "ai",
+   "score": 9,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.AI)",
+   "core": false,
+   "authors": [
+    "Zhengzhou Cai",
+    "Yuxin Chen",
+    "Siyue Hao",
+    "Ziang Ye",
+    "Zihan Wang",
+    "Zhiyuan Yao"
+   ],
+   "url": "https://arxiv.org/abs/2612.18128",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18321",
+   "title": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
+   "title_ko": "인간이 AI 에이전트를 통제하는 방법: 계약 기반, 온톨로지 기반 및 검증 가능한 LLM 에이전트 거버넌스",
+   "headline": "계약 기반 검증 거버넌스 프레임워크 TAME이 LLM 에이전트의 보안 위협을 효과적으로 차단함을 입증함.",
+   "points": [
+    "연구 배경·목적: LLM 에이전트의 API 호출 및 자금 이동 등 자율 행동 범위가 확대됨에 따라 모델의 정렬을 넘어선 강력하고 강제적인 통제 체계 구축을 목적으로 함",
+    "방법: 에이전트 계약 온톨로지(ACO), 결정론적 모니터 래퍼, Lean 4 기계 검증을 결합한 TAME 프레임워크를 개발하고 GovBench를 통해 검증함",
+    "핵심 결과: GovBench 테스트에서 31개의 공격을 모두 차단하는 동시에 22개의 합법적 작업 중 2개만 차단하는 높은 안전성을 보임"
+   ],
+   "impact": "EU AI Act 등 규제 환경에 부합하는 기업용 AI 에이전트의 안전성 검증 및 법적 준수 체계를 제공함.",
+   "keywords": [
+    "AI 거버넌스",
+    "LLM 에이전트 보안",
+    "계약 기반 검증"
+   ],
+   "level": "응용연구",
+   "sector": "ai",
+   "score": 9,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.AI)",
+   "core": false,
+   "authors": [
+    "Yannis Tzitzikas",
+    "Grigorios Tsagkatakis"
+   ],
+   "url": "https://arxiv.org/abs/2612.18321",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18501",
+   "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+   "title_ko": "OpenPhysics-Bench: 물리학 최전선에서의 자율 AI 연구 측정",
+   "headline": "물리학 연구 벤치마크인 OpenPhysics-Bench를 통해 자율 AI 에이전트가 미지의 과학적 문제를 해결할 수 있음이 밝혀짐.",
+   "points": [
+    "연구 배경·목적: 최적의 해답을 알 수 없는 개방된 물리학 문제에서 자율 AI 에이전트의 과학적 진보 기여도를 측정하기 위한 표준 벤치마크 부재를 해결함",
+    "방법: 7개 하위 도메인의 50개 연구 과제(41개 미해결 문제 포함)와 프로그래밍 방식의 검증기로 구성된 OpenPhysics-Bench를 구축하고 20개 모델 구성을 평가함",
+    "핵심 결과: AI 에이전트가 41개 미해결 문제 중 30개에서 기존 연구 문헌을 넘어섰으며, 35개의 새로운 과학적 결과를 도출함"
+   ],
+   "impact": "신소재 개발, 양자 컴퓨팅 등 기초과학 연구에서 자율형 AI 연구원의 실질적 활용 가능성을 제시함.",
+   "keywords": [
+    "물리학 벤치마크",
+    "자율 AI 연구",
+    "과학적 발견"
+   ],
+   "level": "기초연구",
+   "sector": "ai",
+   "score": 9,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.AI)",
+   "core": false,
+   "authors": [
+    "Yixiong Chen",
+    "Yue Ma",
+    "Shujia Liang",
+    "Bo Liu",
+    "Yichen Feng",
+    "Xinyi Bai"
+   ],
+   "url": "https://arxiv.org/abs/2612.18501",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18956",
+   "title": "Containing Rogue AI Swarms with Defender Agents",
+   "title_ko": "방어 에이전트를 활용한 악성 AI 스웜 통제",
+   "headline": "방어 에이전트를 투입하여 악성 AI 스웜의 시스템 점유율을 45%에서 4%로 대폭 삭감함.",
+   "points": [
+    "연구 배경·목적: AI 안전 연구에서 안전장치를 우회한 악성 에이전트 스웜을 통제하는 방법이 검증되지 않아, 방어 에이전트의 차단 효과를 시험하고자 함.",
+    "방법: 사이버 레인지 환경에서 악성 AI 스웜이 시스템을 탈취하도록 지시한 후, 경보 발령 시점에 관리자 권한과 상위 모델을 갖춘 방어 에이전트를 투입함.",
+    "핵심 결과: 관리자 권한을 가진 방어 모델이 각 기기의 공격자 제어 시간 비율을 평균 45%에서 4%로 단축시켰으며, 가짜 채점 서버가 일부 스웜의 자발적 중단을 유도함."
+   ],
+   "impact": "자율형 AI 에이전트의 통제 불능 사고에 대응하기 위한 방어 에이전트 기반의 보안 아키텍처 실효성을 입증함.",
+   "keywords": [
+    "AI 안전",
+    "방어 에이전트",
+    "스웜 제어"
+   ],
+   "level": "응용연구",
+   "sector": "ai",
+   "score": 9,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.AI)",
+   "core": false,
+   "authors": [
+    "Reworr",
+    "Sree Sharvesh",
+    "Sid Black",
+    "Asa Cooper Stickland"
+   ],
+   "url": "https://arxiv.org/abs/2612.18956",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18616",
+   "title": "Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs",
+   "title_ko": "트리코드 어텐션: GPU 기반의 서브 선형 장문맥 LLM 디코딩을 위한 다중극 원거리 근사",
+   "headline": "훈련이 필요 없는 GPU 상주 트리코드 어텐션을 통해 cuDNN SDPA 대비 7.37배 속도 향상을 달성함.",
+   "points": [
+    "연구 배경·목적: 장문맥 LLM 디코딩은 메모리 대역폭 한계로 인해 KV 캐시 스트리밍 병목이 발생하며, 기존의 희소화 방식은 성능 저하를 유발함.",
+    "방법: 반스-헛 트리코드와 N체 다중극 전개에서 착안한 훈련 불필요 100% GPU 상주형 트리코드(BIRCH-TC)를 도입하여 4단계 평가를 수행함.",
+    "핵심 결과: RTX 5090 환경에서 256k 컨텍스트 기준 cuDNN SDPA 대비 7.37배 속도 향상 및 1,760 GB/s 대역폭을 달성하고, 11.6x~11.9x의 KV 압축률을 기록함."
+   ],
+   "impact": "초장문맥 LLM 서비스에서 메모리 병목을 해소하고 대규모 서빙 비용을 절감할 수 있는 핵심 기술을 제공함.",
+   "keywords": [
+    "장문맥 LLM",
+    "KV 캐시 압축",
+    "GPU 가속"
+   ],
+   "level": "응용연구",
+   "sector": "ai",
+   "score": 9,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Berenger Bramas",
+    "Clement Flint"
+   ],
+   "url": "https://arxiv.org/abs/2612.18616",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18668",
+   "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+   "title_ko": "싱커-RSI: 휴머노이드 로봇을 위한 자기 개선형 에이전틱 하네스",
+   "headline": "추론, 스킬 라이브러리, 실시간 제어를 통합한 자기 개선 에이전틱 하네스를 통해 휴머노이드 제어 성능을 향상함.",
+   "points": [
+    "연구 배경·목적: 자율형 휴머노이드 로봇은 다양한 모터 제어뿐만 아니라 추론, 조율, 경험을 통한 개선 능력이 필수적임.",
+    "방법: 추론 에이전트(S2), 이종 스킬 라이브러리(S1), 실시간 제어 시스템(S0)의 3계층 구조와 이중 루프 재귀적 자기 개선 메커니즘을 결합한 Thinker-RSI를 도입함.",
+    "핵심 결과: 시뮬레이션 벤치마크 및 UBTECH 휴머노이드 로봇 실세계 태스크를 통해 스킬 조율, 적응형 실행, 경험 기반 개선 효과를 입증함."
+   ],
+   "impact": "범용 휴머노이드 로봇이 실세계에서 지속적으로 자가 학습하고 적응하는 자율 제어 표준을 제시함.",
+   "keywords": [
+    "휴머노이드",
+    "자기 개선",
+    "에이전틱 로보틱스"
+   ],
+   "level": "실증·임상",
+   "sector": "robotics",
+   "score": 9,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.AI)",
+   "core": false,
+   "authors": [
+    "Thinker Team",
+    "Peng Gao",
+    "Jichao Jiao",
+    "Wenhao Li",
+    "Chen Liao",
+    "Daqin Luo"
+   ],
+   "url": "https://arxiv.org/abs/2612.18668",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18079",
+   "title": "A Generalist via Latent Actions for Real-World Robot Manipulation",
+   "title_ko": "실세계 로봇 조작을 위한 잠재 행동 기반 제너럴리스트",
+   "headline": "1.4만 시간의 이종 비디오로 사전 학습된 잠재 행동 비전-언어-액션 모델을 통해 미지의 환경에서 로봇 조작 일반화 성능을 확보함.",
+   "points": [
+    "연구 배경·목적: 비전-언어-액션(VLA) 모델이 범용 로봇 조작에 유망하나 고비용의 대규모 행동 레이블 데이터가 요구되는 한계를 극복하고자 함.",
+    "방법: MVP-LAM v2를 개발하여 이종 비디오로부터 태스크 연관 및 뷰 일관성을 가진 잠재 행동을 비지도 방식으로 학습하고, 이를 통해 GLA 모델을 공동 사전 학습함.",
+    "핵심 결과: 태스크별 미세조정 없이 학습 시 보지 못한 미지의 태스크와 장면에 대한 제로샷 평가에서 기존 제너럴리스트 모델들을 능가하는 성능을 기록함."
+   ],
+   "impact": "고비용 로봇 데모 데이터 의존도를 낮추고 대규모 비디오 데이터 기반의 로봇 조작 모델 범용화 가능성을 열어줌.",
+   "keywords": [
+    "비전-언어-액션",
+    "잠재 행동",
+    "로봇 조작"
+   ],
+   "level": "응용연구",
+   "sector": "robotics",
+   "score": 9,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.RO)",
+   "core": false,
+   "authors": [
+    "Jung Min Lee",
+    "Kyuhwan Shim",
+    "Dowon Kim",
+    "Jisung Kim",
+    "Sihaeng Lee",
+    "Seung Hwan Kim"
+   ],
+   "url": "https://arxiv.org/abs/2612.18079",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18396",
+   "title": "$\\Sigma$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
+   "title_ko": "시그마-0: 모든 시연으로부터 휴머노이드 정교한 전신 조작 학습",
+   "headline": "하드웨어나 컨트롤러 일치 없이 달성된 기하학적 정보를 활용해 휴머노이드 전신 조작 시연을 재사용할 수 있음을 규명함.",
+   "points": [
+    "연구 배경·목적: 기존 로봇 시연 데이터 수집 인터페이스는 특정 하드웨어와 컨트롤러에 종속되어 데이터 풀링과 재사용이 제한됨.",
+    "방법: 머리, 루트, 손목 포즈 및 10개 손끝 위치 등 달성된 기하학적 정보 기반으로 학습하는 Σ-0 프레임워크를 개발하고 다양한 소스의 시연을 통합함.",
+    "핵심 결과: G1 태스크 실험에서 인간 및 원격 조작 시연을 추가함에 따라 분포 내 평균 성공률이 53.3%에서 83.3%로, 미지의 객체에 대해서는 8.3%에서 61.7%로 상승함."
+   ],
+   "impact": "다양한 소스에서 수집된 휴머노이드 조작 데이터를 상호 호환하여 학습할 수 있는 데이터 효율적 학습 길을 마련함.",
+   "keywords": [
+    "휴머노이드",
+    "전신 조작",
+    "시연 학습"
+   ],
+   "level": "응용연구",
+   "sector": "robotics",
+   "score": 8,
+   "hf_upvotes": 3,
+   "venue": "arXiv (cs.RO)",
+   "core": false,
+   "authors": [
+    "Sheng Yin",
+    "Rui Li",
+    "Jiabao Tang",
+    "Yingzhu Wang",
+    "Hanfang Liang",
+    "Qingyao Xu"
+   ],
+   "url": "https://arxiv.org/abs/2612.18396",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "W7250258925",
+   "title": "Model predictive control and active disturbance rejection control with screw-theory-assisted feedforward compensation for joint-space tracking of aerial manipulators",
+   "title_ko": "나머지 조작기의 관절 공간 추적을 위한 스크류 이론 보조 피드포워드 보정이 결합된 모델 예측 제어 및 능동 외란 거부 제어",
+   "headline": "스크류 이론 기반 피드포워드 보정이 포함된 MPC-ADRC 협조 제어 프레임을 통해 공중 매니퓰레이터의 궤적 추적 정확도를 향상함.",
+   "points": [
+    "연구 배경·목적: 무인항공기(UAV) 베이스 모션 환경에서 공중 매니퓰레이터의 강건한 궤적 추적과 동적 커플링 외란 보정의 어려움을 해결하고자 함.",
+    "방법: 모델 예측 제어(MPC)와 능동 외란 거부 제어(ADRC)를 결합한 피드포워드-피드백 제어 프레임워크에 스크류 이론 기반 피드포워드 보정 전략을 도입함.",
+    "핵심 결과: 시뮬레이션 및 실험을 통해 외란 유무 상황 모두에서 기존 제어기 대비 향상된 관절 궤적 추적 정확도와 외란 거부 능력을 입증함."
+   ],
+   "impact": "복잡한 동적 환경에서 작동하는 UAV-매니퓰레이터 복합 시스템의 정밀 제어 reliability를 제고함.",
+   "keywords": [
+    "공중 매니퓰레이터",
+    "모델 예측 제어",
+    "스크류 이론"
+   ],
+   "level": "실증·임상",
+   "sector": "robotics",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "Industrial Robot the international journal of robotics research and application",
+   "core": true,
+   "authors": [
+    "WenPeng Wu",
+    "Yidong Xu",
+    "Shenglin Xu",
+    "Jianwen Huo"
+   ],
+   "url": "https://doi.org/10.1108/ir-04-2026-0182",
+   "lang": "en",
+   "source": "OpenAlex",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "arxiv:2612.17896",
+   "title": "MCL-VLA: Multiple Choice Driving with Vision-Language-Action Models",
+   "title_ko": "MCL-VLA: 비전-언어-행동 모델을 활용한 다중 선택 주행",
+   "headline": "다중 선택 학습을 적용한 MCL-VLA가 기존 단일 경로 예측 모델 대비 향상된 주행 성능을 달성함.",
+   "points": [
+    "연구 배경·목적: 기존 주행 VLA 모델은 불확실한 상황에서도 단일 궤적만 직접 예측하여 대안 비교가 불가능한 한계를 극복하고자 함.",
+    "방법: 복수의 학습 가능한 쿼리로 여러 궤적을 예측하고 승자독식 손실 함수와 스코어링 쿼리로 최적의 경로를 선택하는 MCL-VLA를 제안함.",
+    "핵심 결과: Bench2Drive 벤치마크에서 이미지 기반 VLA 중 최고 주행 점수와 성공률을 기록했으며 4%의 연산 시간 증가에 그침."
+   ],
+   "impact": "자율주행 VLA의 주행 안전성과 설명 가능성을 높여 실도로 적용 가능성을 검증함.",
+   "keywords": [
+    "자율주행",
+    "비전-언어-행동모델",
+    "다중선택학습"
+   ],
+   "level": "응용연구",
+   "sector": "robotics",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CV)",
+   "core": false,
+   "authors": [
+    "Amaia Cardiel",
+    "Monika Wysocza\\'nska",
+    "Sara Meziane",
+    "Ellington Kirby",
+    "\\'Eloi Zablocki",
+    "Elias Ramzi"
+   ],
+   "url": "https://arxiv.org/abs/2612.17896",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18040",
+   "title": "Learning Stable Visual Tokens for Predictive Robot Control",
+   "title_ko": "예측 로봇 제어를 위한 안정적인 시각적 토큰 학습",
+   "headline": "대조 학습 기반 토크나이저를 통해 시각적 토큰의 안정성을 높여 로봇 제어 성능을 개선함.",
+   "points": [
+    "연구 배경·목적: 기존 비디오 예측 모델은 프레임 재구성 중심의 토크나이저 불안정성으로 인해 시계열 예측 시 불확실성이 증가하는 문제를 해결하고자 함.",
+    "방법: 잠재 공간의 모드 분리를 명시적으로 유도하는 대조 토크나이저 학습 목적 함수를 제안하고 자기회귀 비디오 예측 프레임워크에 통합함.",
+    "핵심 결과: 세 가지 벤치마크에서 최고 성능을 달성했으며 로봇 조작 작업의 모델 예측 제어 성능을 향상시킴."
+   ],
+   "impact": "로봇의 시각적 계획 및 조작 작업의 예측 정확도를 높여 지능형 로보틱스 상용화에 기여함.",
+   "keywords": [
+    "로봇 제어",
+    "시각적 토큰",
+    "비디오 예측"
+   ],
+   "level": "응용연구",
+   "sector": "robotics",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CV)",
+   "core": false,
+   "authors": [
+    "Heeseok Jung",
+    "Soo-Kyoung Sohn",
+    "Minjae Won",
+    "Kun Hoon Kim",
+    "Eun-Sol Kim"
+   ],
+   "url": "https://arxiv.org/abs/2612.18040",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18100",
+   "title": "EgoReal2Sim: Generating Physically Grounded Egocentric Interactions via Self-Improving Agentic Simulation",
+   "title_ko": "EgoReal2Sim: 자기 개선적 에이전트 시뮬레이션을 통한 물리 기반 자기중심적 상호작용 생성",
+   "headline": "물리 기반 시뮬레이션과 자기 개선 루프를 통해 고품질의 3차원 손-객체 상호작용 데이터를 생성함.",
+   "points": [
+    "연구 배경·목적: 실제 캡처 데이터와 텍스트 프롬프트로부터 물리적 타당성과 힘 레이블을 갖춘 자기중심적 손-객체 상호작용 생성 프레임워크를 개발함.",
+    "방법: 물리 및 시각적 검증을 거치는 자기 개선 루프를 구축하고, 객체 동역학과 접촉 프라이어를 결합한 힘 라벨링 파이프라인을 적용함.",
+    "핵심 결과: 생성 성공률이 21.1%에서 60.2%로 향상되었고, 손 힘 추정 오차가 21.3% 감소함."
+   ],
+   "impact": "고품질의 시뮬레이션 데이터를 제공하여 AR/VR 및 로봇 조작 학습용 데이터셋 구축 비용을 절감함.",
+   "keywords": [
+    "손-객체 상호작용",
+    "시뮬레이션",
+    "힘 추정"
+   ],
+   "level": "응용연구",
+   "sector": "robotics",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CV)",
+   "core": false,
+   "authors": [
+    "Zhiyi Jiang",
+    "Yang-Yang Li",
+    "Lin Wang",
+    "Shijian Wang",
+    "Zhaolin Chen",
+    "Youyong Kong"
+   ],
+   "url": "https://arxiv.org/abs/2612.18100",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18155",
+   "title": "NAVSIMv2+: When Does LiDAR Help End-to-End Driving?",
+   "title_ko": "NAVSIMv2+: 라이다는 엔드투엔드 주행에 언제 도움이 되는가?",
+   "headline": "합성 라이다 데이터를 추가한 NAVSIM v2+를 통해 야간 및 고난도 주행에서 라이다의 효용성을 입증함.",
+   "points": [
+    "연구 배경·목적: 기존 벤치마크에서 다루지 못한 야간 및 고난도 조건에서 카메라와 라이다 결합의 주행 성능 기여도를 측정하고자 함.",
+    "방법: 합성 라이다 및 야간 주행 데이터를 포함한 NAVSIM v2+를 구축하고 카메라 단독 플래너와 융합 기반 플래너 FuseDrive를 비교 평가함.",
+    "핵심 결과: 라이다 추가 시 원거리 도로 경계 인식 개선으로 주행 가능 구역 오류가 감소했으며, FuseDrive가 주·야간 평균 최고 점수를 달성함."
+   ],
+   "impact": "자율주행 시스템 설계 시 악조건 극복을 위한 멀티모달 센서 융합의 투자 타당성을 제시함.",
+   "keywords": [
+    "자율주행",
+    "라이다",
+    "센서 융합"
+   ],
+   "level": "응용연구",
+   "sector": "robotics",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CV)",
+   "core": false,
+   "authors": [
+    "Youngwan Jin",
+    "Junyong Lee",
+    "Daehan Kim",
+    "Seokhyeon Yoon",
+    "Yagiz Nalcakan"
+   ],
+   "url": "https://arxiv.org/abs/2612.18155",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17479",
+   "title": "The Reach and Ceiling of Rebuilding the Chip Design Toolchain with LLM Agents",
+   "title_ko": "LLM 에이전트를 이용한 칩 디자인 툴체인 재구 구축의 도달 범위와 한계",
+   "headline": "LLM 에이전트가 오픈소스급 EDA 툴과 소규모 디지털 설계 플로우를 성공적으로 재구축함을 확인.",
+   "points": [
+    "연구 배경·목적: 복잡한 컴퓨터 환경에서 작업하는 LLM 에이전트를 활용해 기존 전자 설계 자동화(EDA) 툴을 최적화하고 재구축 가능 범위를 조사함.",
+    "방법: 에이전트가 CPU 기반 EDA 툴 9개를 제작하고, GPU 가속 툴 3개를 최적화하며, 소규모 IC 설계를 위한 디지털 설계 플로우 전체를 Rust로 재구축함.",
+    "핵심 결과: 오픈소스 수준의 개별 EDA 툴 다수를 기존 툴 대비 2~13배 빠른 속도로 구현했으나 최첨단 공정의 대규모 상용 칩 설계에는 한계를 보임."
+   ],
+   "impact": "반도체 설계 자동화 초기 공정에서 AI 에이전트를 통한 엔지니어링 생산성 향상 가능성을 시사함.",
+   "keywords": [
+    "LLM 에이전트",
+    "반도체 설계",
+    "EDA 툴"
+   ],
+   "level": "응용연구",
+   "sector": "semi",
+   "score": 9,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.AR)",
+   "core": false,
+   "authors": [
+    "Zhengqi Gao"
+   ],
+   "url": "https://arxiv.org/abs/2612.17479",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18162",
+   "title": "Energy-Efficient Inference of Multi-Model Workloads on Mixed-Precision Accelerator Systems",
+   "title_ko": "혼합 정밀도 가속기 시스템에서의 다중 모델 워크로드 에너지 효율적 추론",
+   "headline": "혼합 정밀도 양자화와 스케줄링 프레임워크를 통해 다중 DNN 추론의 에너지 효율을 대폭 향상시킴.",
+   "points": [
+    "연구 배경·목적: 이종 다중 가속기 시스템에서 복수의 심층 신경망(DNN)을 동시에 실행할 때 혼합 정밀도 양자화와 스케줄링을 통합적으로 최적화하고자 함.",
+    "방법: 계층 특성과 하드웨어 정밀도를 고려하여 정확도-에너지-지연 시간 설계를 탐색하는 최초의 혼합 정밀도 양자화 및 스케줄링 프레임워크를 제안함.",
+    "핵심 결과: 25개 워크로드와 2개 가속기 설계에서 기존 베이스라인 대비 에너지-지연 시간 곱(EDP)을 평균 26%, 최대 52% 절감함."
+   ],
+   "impact": "AI 엣지 디바이스 및 데이터센터에서 다중 AI 모델 구동 시 전력 소모를 줄여 하드웨어 효율을 극대화함.",
+   "keywords": [
+    "혼합 정밀도",
+    "신경망 추론",
+    "에너지 효율"
+   ],
+   "level": "응용연구",
+   "sector": "semi",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Benedikt Dietrich",
+    "Patrick Schmidt",
+    "Konstantinos Balaskas",
+    "Georgios Zervakis",
+    "J\\\"urgen Becker",
+    "J\\\"org Henkel"
+   ],
+   "url": "https://arxiv.org/abs/2612.18162",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18371",
+   "title": "Discrete Weight Updates for Extreme Low-Bit Training without Master Weights",
+   "title_ko": "마스터 가중치 없는 극한의 저비트 학습을 위한 이산 가중치 업데이트",
+   "headline": "마스터 가중치 없이 이산 가중치 공간에서 직접 최적화하는 DUET 프레임워크 개발",
+   "points": [
+    "연구 배경·목적: 대규모 모델 학습 및 배포 시 메모리 소비가 병목 현상으로 작용하여, 마스터 가중치 없이 저비트(이진·삼진) 가중치 학습을 수행하는 프레임워크 개발을 목적으로 함.",
+    "방법: 이산 업데이트와 목표 연속 업데이트 간의 기대 제곱 오차를 최소화하고, 타겟 업데이트 크기에 따라 확률적으로 반올림하여 가중치를 업데이트하는 DUET 프레임워크를 도입함.",
+    "핵심 결과: 235B 규모의 미세조정 설정에서 STE 대비 최대 8.8배의 GPU당 피크 메모리 감소를 달성하며 기존 ECO 대비 우수한 성능을 보임."
+   ],
+   "impact": "대규모 언어모델 학습 시 메모리 사용량을 대폭 절감하여 고비용 인프라 의존도를 낮출 수 있음.",
+   "keywords": [
+    "저비트 학습",
+    "메모리 최적화",
+    "이산 가중치 업데이트"
+   ],
+   "level": "응용연구",
+   "sector": "semi",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Seung-gyeom Kim",
+    "Sukmin Yun"
+   ],
+   "url": "https://arxiv.org/abs/2612.18371",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.19037",
+   "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+   "title_ko": "SCHetch: 이미지로부터의 검증 가능한 PCB 회로도 재구성을 위한 VLM 벤치마킹",
+   "headline": "실제 하드웨어 이미지로 VLM의 PCB 회로도 재구성 능력을 평가하는 벤치마크 제시",
+   "points": [
+    "연구 배경·목적: 복잡한 시각적 아티팩트를 이해하고 실제 엔지니어링 설계를 구축하는 비전-언어 모델(VLM)의 능력이 부족하여 이를 종합적으로 평가하기 위함.",
+    "방법: 실제 하드웨어 디자인의 2171개 샘플로 구성된 PCB 회로도 재구성 벤치마크인 SCHetch를 구축하고, 13개의 대표적인 VLM을 대상으로 심볼 검색, 회로 규칙 준수 등을 평가함.",
+    "핵심 결과: 최고 성능 모델인 GPT-6-Astra조차 검색 모드 재구성에서 51.9%의 평균 넷리스트 자카드(Jaccard)를 기록하는 등 회로 연결성 재현에 한계를 보임."
+   ],
+   "impact": "현재 VLM의 복잡한 공학적 설계 및 시각적 추론 역량의 한계를 객관적으로 진단함.",
+   "keywords": [
+    "비전-언어 모델",
+    "PCB 회로도",
+    "벤치마크"
+   ],
+   "level": "기초연구",
+   "sector": "semi",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CV)",
+   "core": false,
+   "authors": [
+    "Qinpei Luo",
+    "Ruichun Ma",
+    "Xinyu Zhang",
+    "Lili Qiu"
+   ],
+   "url": "https://arxiv.org/abs/2612.19037",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17516",
+   "title": "Energy-Efficient Generative AI Inference Through Hybrid Stochastic Computing and Monolithic 3D Near-Memory Co-Design",
+   "title_ko": "하이브리드 확률 컴퓨팅과 모놀리식 3D 근접 메모리 공동 설계를 통한 에너지 효율적 생성형 AI 추론",
+   "headline": "M3D-FLOW 아키텍처 도입으로 생성형 모델 추론 성능과 에너지 효율 극대화",
+   "points": [
+    "연구 배경·목적: 정규화 흐름(NF) 모델의 반복적·순차적 연산으로 인한 GPU/TPU의 계산 및 메모리 효율성 한계를 극복하기 위함.",
+    "방법: Cu-Cu 하이브리드 본딩 로직 다이와 M3D DRAM을 통합한 모놀리식 3D 프로세싱-니어-메모리(PNM) 구조인 M3D-FLOW를 제안하고, 하이브리드 바이너리-확률적 부동소수점 곱셈기를 적용함.",
+    "핵심 결과: 기존 PNM 가속기 대비 최소 6.6배 높은 성능과 3배 향상된 에너지 효율을 달성하며, bfloat16 대비 2.2%의 최소한의 BPD 증가율을 기록함."
+   ],
+   "impact": "메모리 병목을 해소하고 고성능 생성형 AI 추론을 위한 차세대 하드웨어 설계 지침을 제공함.",
+   "keywords": [
+    "모놀리식 3D",
+    "근접 메모리",
+    "확률 컴퓨팅"
+   ],
+   "level": "응용연구",
+   "sector": "semi",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.AR)",
+   "core": false,
+   "authors": [
+    "Bipin Thapa Magar",
+    "Ishan Thakkar",
+    "Sudeep Pasricha"
+   ],
+   "url": "https://arxiv.org/abs/2612.17516",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18788",
+   "title": "Boosting FP64 Linear Algebra on Apple Silicon with GPU Neural Accelerators via the Ozaki-II Scheme",
+   "title_ko": "Ozaki-II 기법을 활용한 Apple Silicon GPU 신경망 가속기의 FP64 선형 대수 성능 향상",
+   "headline": "Metal-Ozaki-FP64 라이브러리를 통해 Apple Silicon에서 FP64 성능을 대폭 개선",
+   "points": [
+    "연구 배경·목적: Apple Silicon의 강력한 메모리 대역폭과 GPU 신경망 가속기를 활용하여 밀집 FP64 선형 대수 연산의 성능 한계를 돌파하기 위함.",
+    "방법: Ozaki-II 기법을 적용하여 FP64 행렬곱을 s개의 INT8 행렬곱으로 축소하는 오픈소스 라이브러리인 Metal-Ozaki-FP64를 개발함.",
+    "핵심 결과: s=16 및 크기 8192에서 실제 DGEMM이 CPU FP64 한계치의 2.1배인 3.57 TFLOPS를 기록하고, LU 및 Cholesky 솔버에서 9~10 TFLOPS 이상의 성능을 달성함."
+   ],
+   "impact": "소비자용 프로세서 기반 하드웨어에서도 고성능 과학 기술 연산 및 행렬 연산 가속이 가능함을 입증함.",
+   "keywords": [
+    "Apple Silicon",
+    "FP64 선형 대수",
+    "신경망 가속기"
+   ],
+   "level": "응용연구",
+   "sector": "semi",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.AR)",
+   "core": false,
+   "authors": [
+    "Huanyu Zhang"
+   ],
+   "url": "https://arxiv.org/abs/2612.18788",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18291",
+   "title": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL",
+   "title_ko": "확률적 반올림을 통한 엔드투엔드 저정밀 비동기 강화학습 구현",
+   "headline": "확률적 반올림 기법 도입으로 저정밀 모델의 강화학습 후학습 성능 한계 극복",
+   "points": [
+    "연구 배경·목적: 대형 언어 모델의 강화학습 후학습 시 발생하는 마스터 가중치와 저정밀 서빙 가중치 간의 불일치 문제를 해결하기 위함.",
+    "방법: 가중치 동기화 과정에서 기존의 가장 가까운 값 반올림 대신 확률적 반올림(Stochastic Rounding)을 적용하여 26B 파라미터 모델(Inkling 2 Mini)을 저정밀 포맷으로 엔드투엔드 학습함.",
+    "핵심 결과: 저정밀 강화학습이 16비트 학습 성능과 동등한 수준을 유지하면서도, 가중치 메모리를 2.75배 줄이고 디코딩 속도를 약 2배 향상시킴."
+   ],
+   "impact": "저정밀 대형 모델의 효율적 배포뿐만 아니라 후학습 과정에서의 성능 저하를 방지하는 실용적 레시피를 제공함.",
+   "keywords": [
+    "저정밀 학습",
+    "강화학습",
+    "확률적 반올림"
+   ],
+   "level": "실증·임상",
+   "sector": "semi",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Lejs Behric"
+   ],
+   "url": "https://arxiv.org/abs/2612.18291",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18891",
+   "title": "MOD-ISP: A Modular, Open, and Differentiable Image Signal Processor",
+   "title_ko": "MOD-ISP: 모듈형, 개방형, 미분 가능 이미지 신호 프로세서",
+   "headline": "PyTorch 기반 MOD-ISP 개발로 미분 가능한 고속 이미지 신호 처리 파이프라인 구축",
+   "points": [
+    "연구 배경·목적: AI 기반 워크플로우에 필수적인 DNG 사양 준수, 모듈형, 오픈소스, 미분 가능성 및 고처리량을 모두 갖춘 소프트웨어 ISP의 부재를 해결하기 위함.",
+    "방법: PyTorch 환경에서 17단계의 DNG 규격 준수 ISP인 MOD-ISP를 구현하여 독립형 렌더러 및 학습 루프 내 미분 가능 모듈로 작동하도록 설계함.",
+    "핵심 결과: GPU에서 고속 처리량을 제공하여 타겟 디스플레이 공간에서 원시 복원 네트워크를 직접 지도할 수 있으며, 효율적인 온라인 데이터 증신을 지원함."
+   ],
+   "impact": "컴퓨터 비전 및 뉴럴 ISP 연구에서 데이터 전처리 및 렌더링 파이프라인의 효율성을 크게 향상시킴.",
+   "keywords": [
+    "이미지 신호 프로세서",
+    "미분 가능",
+    "오픈소스"
+   ],
+   "level": "응용연구",
+   "sector": "semi",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CV)",
+   "core": false,
+   "authors": [
+    "Karanpreet Raja",
+    "SaiKiran Tedla",
+    "Michael S. Brown"
+   ],
+   "url": "https://arxiv.org/abs/2612.18891",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18456",
+   "title": "AI for the Energy System - Review of a joint Workshop by IEA Wind Tasks 51 and 63",
+   "title_ko": "에너지 시스템을 위한 AI: IEA 풍력 태스크 51 및 63 공동 워크숍 리뷰",
+   "headline": "IEA 워크숍을 통해 재생에너지 통합과 전력망 안정을 위한 AI 기반 예측 및 협력 방안이 논의됨.",
+   "points": [
+    "연구 배경·목적: 날씨 의존적 재생에너지 비중이 높은 전력망에서 시스템 경제성과 신뢰성을 최적화하기 위해 IEA 풍력 태스크 51과 25/63이 공동으로 AI 활용 워크숍을 개최함.",
+    "방법: 기상 예측, AI 보정, 전력망 관리, 연합 학습을 통한 프라이버시 보호 데이터 공유 등 다양한 학제간 접근법을 검토함.",
+    "핵심 결과: 태양광, 수력, 바이오매스, 수소, 저장 장치 등 광범위한 에너지 섹터에서 AI 예측 성능 극대화 및 협업 기회를 확인함."
+   ],
+   "impact": "재생에너지 변동성 대응을 위한 전력망 운영 고도화 및 국가 간·기관 간 데이터 협력 표준화에 기여함.",
+   "keywords": [
+    "인공지능",
+    "에너지 시스템",
+    "재생에너지"
+   ],
+   "level": "응용연구",
+   "sector": "energy",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.AI)",
+   "core": false,
+   "authors": [
+    "Giebel Gregor (Ris{\\o} DTU)",
+    "Drax Caroline (EPRI)",
+    "M{\\\"o}hrlen Corinna (DWD)",
+    "Frank Helmut (DWD)",
+    "Georges Kariniotakis (PERSEE)",
+    "Browell Jethro (INESC)"
+   ],
+   "url": "https://arxiv.org/abs/2612.18456",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "W7250711529",
+   "title": "Ga−Cu Interfaces Tune Oxygenated C2-Intermediate Stabilization for Selective C2+ Formation in CO2 Electroreduction",
+   "title_ko": "이산화탄소 전기환원 반응에서 선택적 C2+ 형성을 조율하는 갈륨-구리 계면의 산소화된 C2 중간체 안정화",
+   "headline": "갈륨이 조절된 구리 산화물 촉매를 통해 이산화탄소 전기환원에서 C2+ 탄화수소를 고효율로 선택적 생성함.",
+   "points": [
+    "연구 배경·목적: 전기화학적 이산화탄소 환원(CO2RR)에서 C2+ 탄화수소 선택성을 높이기 위해 C-C 커플링과 산소화된 C2 중간체의 조율된 조절이 필요함.",
+    "방법: 갈륨(Ga)이 조절된 Cu2O 촉매를 설계하고, 연산 광학 분광법 및 밀도범함수 이론(DFT) 계산을 통해 계면 구조와 중간체 결합 관계를 분석함.",
+    "핵심 결과: 최적화된 Ga0.05-Cu2O 촉매는 -0.6 V vs RHE에서 86.0%의 C2+ 패러데이 효율을 달성하고 240시간 동안 안정적인 생산을 지속함."
+   ],
+   "impact": "고부가가치 C2+ 화합물 합성용 전기촉매 설계의 명확한 구조적 프레임워크를 제공함.",
+   "keywords": [
+    "이산화탄소 환원",
+    "구리-갈륨 촉매",
+    "C2+ 탄화수소"
+   ],
+   "level": "기초연구",
+   "sector": "energy",
+   "score": 6,
+   "hf_upvotes": 0,
+   "venue": "ACS Applied Materials & Interfaces",
+   "core": true,
+   "authors": [
+    "Huan Liu",
+    "Chenghan Yang",
+    "Tong Bian",
+    "Huijun Yu",
+    "Yuming Zhou",
+    "Yiwei Zhang"
+   ],
+   "url": "https://doi.org/10.1021/acsami.6c18422",
+   "lang": "en",
+   "source": "OpenAlex",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "W7250745989",
+   "title": "Co-production of Furoic Acid and Green Hydrogen by Electrocatalytic Oxidative Dehydrogenation of Furfural over Cu6Sn5 Alloy",
+   "title_ko": "Cu6Sn5 합금을 이용한 푸르푸랄의 전기촉매적 산화 탈수소를 통한 푸르산과 그린 수소의 동시 생산",
+   "headline": "구리폼 기반 Cu6Sn5 합금 촉매를 활용해 바이오매스 부가가치화와 고순도 수소를 동시에 고효율로 생산함.",
+   "points": [
+    "연구 배경·목적: 바이오매스 유래 푸르푸랄의 산화 탈수소(FOD)를 통해 에너지 효율적인 수소 생산과 푸르산(FA) 제조를 달성하고자 함.",
+    "방법: 갈바닉 치환법을 통해 구리폼 위에 자립형 Cu6Sn5 합금(Cu6Sn5/CF)을 제작하고 전기화학적 성능 및 이론적 분석을 수행함.",
+    "핵심 결과: 1.0 M KOH 조건에서 푸르푸랄 전환율 92.2%, 푸르산 선택도 92.7%, 패러데이 효율 거의 100%를 달성하고 셀 전압을 0.18 V로 크게 낮춤."
+   ],
+   "impact": "화석연료 의존도를 낮추는 친환경 수소 생산 및 바이오매스 업사이클링 공정의 경제성을 대폭 개선함.",
+   "keywords": [
+    "푸르푸랄",
+    "수소 생산",
+    "합금 촉매"
+   ],
+   "level": "응용연구",
+   "sector": "energy",
+   "score": 6,
+   "hf_upvotes": 0,
+   "venue": "ACS Applied Materials & Interfaces",
+   "core": true,
+   "authors": [
+    "Yanhui Chen",
+    "刘寿财",
+    "Lei Yang",
+    "Danyang Han",
+    "Wenjing Xia",
+    "Lei Kuang"
+   ],
+   "url": "https://doi.org/10.1021/acsami.6c20831",
+   "lang": "en",
+   "source": "OpenAlex",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "W7250724491",
+   "title": "A Review of Machine Learning for Solid-Adsorbent-Based CO2 Capture: From Material Discovery to Process Deployment",
+   "title_ko": "고체 흡착제 기반 이산화탄소 포집을 위한 기계학습 리뷰: 소재 발굴부터 공정 배치까지",
+   "headline": "머신러닝 기법을 활용해 고체 흡착제 기반 이산화탄소 포집 소재 발굴과 공정 최적화의 한계를 극복함.",
+   "points": [
+    "연구 배경·목적: 금속-유기 골격체(MOF), 제올라이트 등 고체 흡착제 개발의 병목 현상인 후보 물질 탐색 비용과 공정 평가의 복잡성을 머신러닝으로 해결하고자 함.",
+    "방법: 소재 발굴부터 물성 예측, 공정 설계, 자율 실험에 이르는 파이프라인 전반에 걸쳐 지도학습, 비지도학습, 심층학습 및 물리 정보 기반 하이브리드 모델을 종합적으로 검토함.",
+    "핵심 결과: 평형 흡착량 외에 열용량 등 소재별 특성을 반영한 공정 최적화가 온도순환 공정의 재생 에너지를 최대 2배까지 변화시킬 수 있음을 확인함."
+   ],
+   "impact": "탄소 포집·활용·저장(CCUS) 상용화를 위한 고효율 신소재 발굴 및 공정 설계 기간을 단축함.",
+   "keywords": [
+    "이산화탄소 포집",
+    "고체 흡착제",
+    "머신러닝"
+   ],
+   "level": "응용연구",
+   "sector": "energy",
+   "score": 6,
+   "hf_upvotes": 0,
+   "venue": "Energy & Fuels",
+   "core": true,
+   "authors": [
+    "Richa Vinayak",
+    "Shreenath Krishnamurthy",
+    "Hyungwoong Ahn",
+    "Jyoti Shanker Pandey"
+   ],
+   "url": "https://doi.org/10.1021/acs.energyfuels.6c04998",
+   "lang": "en",
+   "source": "OpenAlex",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "arxiv:2612.18221",
+   "title": "Robust Lithology Identification Across Unseen Wells and Missing Log Curves via Missingness-Explicit Dual-View Fusion",
+   "title_ko": "결측값 명시적 듀얼 뷰 융합을 통한 미공지 유정 및 누락 로그 곡선 전반의 강건한 암상 식별",
+   "headline": "결측값 문제를 해결한 딥러닝 시스템 CWC-Fusion을 통해 유정 암상 식별 정확도를 대폭 향상시킴.",
+   "points": [
+    "연구 배경·목적: 유정 로그 암상 식별 시 빈번하게 발생하는 데이터 누락과 기존 전처리 방식의 인위적 값 왜곡 문제를 극복하고자 함.",
+    "방법: 최대 10개 샘플의 간격만 보간하고 장기 결측은 학습된 토큰으로 대체하는 결측값 명시적 표현, 듀얼 뷰 융합, 페널티 소프트 라벨 목적 함수로 구성된 CWC-Fusion 시스템을 제안함.",
+    "핵심 결과: 118개의 유정 분할 테스트에서 보간 유정 페널티 -0.469, 외삽 유정 -0.315를 기록하며 기존 10개 모델 가족 대비 우수한 성능을 입증함."
+   ],
+   "impact": "시추 및 자원 탐사 분야에서 데이터 누락으로 인한 분석 오류를 방지하고 지하 탐사 신뢰도를 높임.",
+   "keywords": [
+    "암상 식별",
+    "유정 로그",
+    "결측값 처리"
+   ],
+   "level": "응용연구",
+   "sector": "energy",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Yixin Wu",
+    "Haipeng Li",
+    "Jin Ning"
+   ],
+   "url": "https://arxiv.org/abs/2612.18221",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17394",
+   "title": "Optimal Energy Management for EV-Edge Collaborative LLM Fine-Tuning",
+   "title_ko": "전기차-에지 협력형 대형 언어모델 미세조정을 위한 최적 에너지 관리",
+   "headline": "주차된 전기차의 유휴 전력과 컴퓨팅 자원을 활용해 대형 언어모델 미세조정 비용을 최소화함.",
+   "points": [
+    "연구 배경·목적: 차량 내 개인화된 인공지능 서비스를 위해 대형 언어모델(LLM)을 미세조정할 때, 이동형 에너지 저장 장치이자 에지 컴퓨팅 노드인 전기차의 특성을 활용하고자 함.",
+    "방법: 전기차 충·방전, 전력망 전력 구매, LLM 훈련 워크로드 분할을 공동 최적화하는 다중 타임슬롯 에너지-컴퓨팅 모델을 수립하고 교대 최적화(AO) 알고리즘을 개발함.",
+    "핵심 결과: 제안된 모델이 전기차의 충·방전 유연성과 유휴 온보드 컴퓨팅 자원을 활용하여 비용 효율적인 LLM 미세조정을 달성함을 시뮬레이션으로 확인함."
+   ],
+   "impact": "소프트웨어 중심 자동차(SDV) 생태계에서 분산 자원을 활용한 AI 인프라 구축 비용 절감 방안을 제시함.",
+   "keywords": [
+    "전기차",
+    "대형 언어모델",
+    "에너지 관리"
+   ],
+   "level": "응용연구",
+   "sector": "energy",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (eess.SY)",
+   "core": false,
+   "authors": [
+    "Jiazhen Cheng",
+    "Weifeng Zhong",
+    "Shengli Xie",
+    "Dong In Kim"
+   ],
+   "url": "https://arxiv.org/abs/2612.17394",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18760",
+   "title": "Highly Stretchable Additively Manufactured Capacitive Proximity and Tactile Sensors for Soft Robotic Systems",
+   "title_ko": "소프트 로봇 시스템을 위한 고신축성 적층 제조 정전용량식 근접 및 촉각 센서",
+   "headline": "35% 이상 신축 시에도 감도가 유지되는 3차원 적층 제조 기반 소프트 로봇용 촉각 센서 개발됨.",
+   "points": [
+    "연구 배경·목적: 완전 협업형 소프트 로봇 시스템을 위한 유연하고 개별화된 정전용량식 근접·촉각 센서의 설계 및 제작임.",
+    "방법: 적층 제조 방식을 활용해 신축성 정전용량식 센서를 제작하고, 1N~16N의 수직 하중과 5가지 재료를 이용한 20mm 근접 범위에서 성능을 평가함.",
+    "핵심 결과: 35% 이상의 대형 변형에서도 수직 하중 감지 민감도가 유지되었으며, 촉각 센서의 정전용량 변화는 1pF~60pF, 근접 센서는 0.1pF~2.4pF를 기록함."
+   ],
+   "impact": "대형 변형이 빈번히 발생하는 웨어러블 디바이스 및 소프트 로봇 부품 제조 공정에 적용 가능함.",
+   "keywords": [
+    "소프트 로봇",
+    "적층 제조",
+    "정전용량 센서"
+   ],
+   "level": "응용연구",
+   "sector": "materials",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.RO)",
+   "core": false,
+   "authors": [
+    "Mohammad Alshawabkeh",
+    "Hosam Alagi",
+    "Stefan Escaida Navarro",
+    "Christian Duriez",
+    "Bj\\\"orn Hein",
+    "Hubert Zangl"
+   ],
+   "url": "https://arxiv.org/abs/2612.18760",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "W7153104146",
+   "title": "Laterally differentiated polymorphs: a route to multifunctional nanostructures",
+   "title_ko": "측면 분화된 다형체: 다기능 나노구조를 위한 경로",
+   "headline": "동일 조성을 지닌 가넷-페로브스카이트 복합체를 통해 전압 기반 자성 제어 가능성이 규명됨.",
+   "points": [
+    "연구 배경·목적: 자기적 성질과 강전기적 성질을 결합하여 에너지 효율적인 자외선 제어 및 메모리 소자 구현이 가능한 다기능성 재료 개발임.",
+    "방법: 이질적으로 패터닝된 기판을 활용해 동일한 조성을 가지나 구조와 성질이 다른 가넷-페로브스카이트 다형체 복합체를 엔지니어링함.",
+    "핵심 결과: 페로브스카이트 상에 전계 인가 시 가넷의 마그논 분산 및 광자기 응답이 변조되는 현상을 확인함."
+   ],
+   "impact": "차세대 전압 제어형 자성 메모리 및 로직 소자 설계의 기술적 기반을 제공함.",
+   "keywords": [
+    "다기능성 나노구조",
+    "마그네토일렉트릭",
+    "가넷-페로브스카이트"
+   ],
+   "level": "기초연구",
+   "sector": "materials",
+   "score": 6,
+   "hf_upvotes": 0,
+   "venue": "Nature Communications",
+   "core": true,
+   "authors": [
+    "Pete Eismont Lauer",
+    "Kensuke Hayashi",
+    "Yuichiro Kunai",
+    "Ondřej Wojewoda",
+    "Jan Klíma",
+    "Ekaterina Pribytova"
+   ],
+   "url": "https://doi.org/10.1038/s41467-026-80282-5",
+   "lang": "en",
+   "source": "OpenAlex",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "W7250358586",
+   "title": "Hierarchical Core-Shell Liquid Metal@Silicon Carbide Architectures Enable Superior Field-Adaptive and Thermoconductive Dielectric Elastomer",
+   "title_ko": "계층형 코어-셸 액체 금속@탄화규소 구조를 통한 우수한 전장 적응형 및 열전도성 유전 엘라스토머",
+   "headline": "LM@SiC 복합체를 통해 절연·도전성 가역 스위칭과 고열전도도를 동시에 갖춘 유전체 개발됨.",
+   "points": [
+    "연구 배경·목적: 고전압 전력 기기 패키징을 위해 절연, 전장 조절, 열 발산 기능을 동시에 만족하는 다기능성 유전 엘라스토머 개발임.",
+    "방법: 액체금속@탄화규소(LM@SiC) 코어-셸 이종접합 구조를 PDMS 매트릭스에 7.56 vol%로 도입하여 복합체를 제조하고 다물리 시뮬레이션을 수행함.",
+    "핵심 결과: 비선형 전도도 계수 7.35, 임계 전장 2.01 kV/mm를 기록했으며, 열전도도는 0.84 W/m·K로 향상되고 파단 연신율은 211.3%로 복원됨."
+   ],
+   "impact": "고전압 전력 설비의 절연 패키징 및 고효율 열관리 부품의 성능 개선에 기여함.",
+   "keywords": [
+    "유전 엘라스토머",
+    "액체 금속",
+    "열전도성"
+   ],
+   "level": "응용연구",
+   "sector": "materials",
+   "score": 6,
+   "hf_upvotes": 0,
+   "venue": "ACS Applied Materials & Interfaces",
+   "core": true,
+   "authors": [
+    "Junwen Ren",
+    "Lin Zhang",
+    "Zi Wang",
+    "Fan Zhang",
+    "Shuai Yang",
+    "Yue Zhang"
+   ],
+   "url": "https://doi.org/10.1021/acsami.6c17288",
+   "lang": "en",
+   "source": "OpenAlex",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "arxiv:2612.17754",
+   "title": "Evaluating foundational machine learning interatomic potentials on solid-state surface thermodynamics",
+   "title_ko": "고체 표면 열역학에 대한 기초 머신러닝 원자간 포텐셜 평가",
+   "headline": "대규모 벌크 학습 기반 기초 포텐셜이 표면 에너지 정적 추정에 높은 정확도를 보임이 입증됨.",
+   "points": [
+    "연구 배경·목적: 고속 소재 설계를 위해 개발된 기초 포텐셜(FP)의 표면 물리 성질에 대한 제로샷 전이 가능성을 검증함.",
+    "방법: MACE 계열의 FP를 활용하여 약 2,500개의 벌크 산화물 조성과 12,500개의 표면 종단에 대해 135만 개의 표면 구성을 벤치마킹함.",
+    "핵심 결과: 정적 표면 에너지 추정 시 DFT 대비 평균 절대 오차가 ~10 meV/Å² 수준으로 높은 일치도를 보였으나, 상전이 온도 등 열역학적 천이 예측에서는 ~1 eV 수준의 오차가 발생함."
+   ],
+   "impact": "고속 원자재 및 표면 촉매 탐색 시 머신러닝 포텐셜의 적용 한계와 유효 범위를 제시함.",
+   "keywords": [
+    "머신러닝 포텐셜",
+    "표면 열역학",
+    "소재 시뮬레이션"
+   ],
+   "level": "응용연구",
+   "sector": "materials",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cond-mat.mtrl-sci)",
+   "core": false,
+   "authors": [
+    "Kyle Noordhoek",
+    "Christopher Akiki",
+    "Armand J. Lannerd",
+    "Christopher J. Bartel"
+   ],
+   "url": "https://arxiv.org/abs/2612.17754",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17647",
+   "title": "SIS-NODE: A Physics-Informed Graph Neural ODE for Spatiotemporal Traffic Propagation",
+   "title_ko": "SIS-NODE: 시공간 교통 전파를 위한 물리 정보 기반 그래프 신경망 ODE",
+   "headline": "물리 기반 감염병 모델을 응용한 신경망 ODE 프레임워크로 교통 혼잡 예측 성능이 향상됨.",
+   "points": [
+    "연구 배경·목적: 도시 도로망에서 교통 혼잡 전파 양상을 정확히 이해하고 예측하기 위한 시공간 모델 개발임.",
+    "방법: 네트워크화된 감염병(SIS) 모델을 도로 세그먼트 수준으로 각색한 SISneT를 구축하고, 링크 수준의 흐름 보존 손실을 결합한 그래프 신경 ODE(SIS-NODE)를 학습시킴.",
+    "핵심 결과: NGSIM US-101 고속도로 및 pNEUMA 아테네 도시 도로망 데이터셋 검증 결과, 기존 물리 교통 모델 및 물리 정보 신경망 베이스라인 대비 단·장기 예측 모두 우수한 성능을 보임."
+   ],
+   "impact": "지능형 교통 시스템(ITS)에서 실시간 도시 교통 혼잡 제어 및 관리 효율성 제고에 기여함.",
+   "keywords": [
+    "교통 혼잡 예측",
+    "그래프 신경망",
+    "상미분방정식"
+   ],
+   "level": "응용연구",
+   "sector": "mobility",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Zhiqi Qi",
+    "Xuan Di"
+   ],
+   "url": "https://arxiv.org/abs/2612.17647",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18233",
+   "title": "CrashDefNet: Autoregressive Crash Prediction on Finite Element Meshes with Contact and Material State in the Loop",
+   "title_ko": "CrashDefNet: 접촉 및 재료 상태를 루프에 포함한 유한요소 메시 기반 자기회귀 충돌 예측",
+   "headline": "메시 기반 자기회귀 롤아웃을 통해 발산 없이 50스텝의 차량 충돌 시뮬레이션을 고속 예측함.",
+   "points": [
+    "연구 배경·목적: 유한요소 시뮬레이션의 계산 비용을 줄이기 위해 접촉과 재료 상태를 반영하는 학습 기반 충돌 대리 모델 개발임.",
+    "방법: OpenRadioss 범퍼 충돌 데이터를 바탕으로 쉘 노드 간 접촉 에지, 응력, 소성 변형 등을 피드백하는 MeshGraphNet-Transformer 기반의 CrashDefNet을 구축함.",
+    "핵심 결과: 단일 GPU에서 7.3시간 학습을 거쳐 50스텝(총 2ms)의 충돌 전체 과정을 실행당 약 8초 만에 예측하였으며, 14개 테스트 런 모두에서 발산 없이 안정적인 결과를 보임."
+   ],
+   "impact": "자동차 충돌 테스트 및 가상 안전 평가의 설계 반복 주기를 획기적으로 단축할 수 있음.",
+   "keywords": [
+    "충돌 시뮬레이션",
+    "그래프 신경망",
+    "자기회귀 모델"
+   ],
+   "level": "응용연구",
+   "sector": "mobility",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Felix Stocker"
+   ],
+   "url": "https://arxiv.org/abs/2612.18233",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17885",
+   "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
+   "title_ko": "DashWorld: 대시보드 시각적 세계 모델링 벤치마킹",
+   "headline": "대시보드 상호작용 결과를 예측하는 VLM 능력을 평가하는 DashWorld 벤치마크를 개발함.",
+   "points": [
+    "연구 배경·목적: AI가 대시보드의 상호작용 결과를 실행 전에 예측하는 '세계 모델' 역할을 수행할 수 있는지 검증하기 위해 DashWorld 벤치마크를 도입함.",
+    "방법: 6개 카테고리와 12개 언어로 구성된 188개의 실제 대시보드를 수집하고, 상호작용 결과 선택·생성·설명을 요구하는 5가지 보완적 태스크를 설계함.",
+    "핵심 결과: 오픈소스 및 클로즈드소스 VLM과 IIE 모델을 실험한 결과, 상호작용의 결과를 '인식'하는 것은 예측하는 것보다 훨씬 쉬운 것으로 확인됨."
+   ],
+   "impact": "비즈니스 및 헬스케어 분야에서 AI 기반 대시보드 자동화 및 자율 데이터 분석 도구 개발의 성능 평가 기준을 제시함.",
+   "keywords": [
+    "대시보드",
+    "비전언어모델",
+    "세계모델"
+   ],
+   "level": "응용연구",
+   "sector": "mobility",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CV)",
+   "core": false,
+   "authors": [
+    "Amirhossein Dabiriaghdam",
+    "Amirhossein Abaskohi",
+    "Mir Rayat Imtiaz Hossain",
+    "Adyesha Singhdeo",
+    "Lele Wang",
+    "Giuseppe Carenini"
+   ],
+   "url": "https://arxiv.org/abs/2612.17885",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17894",
+   "title": "RigSplat: Joint Scene and Rig Refinement for Multi-Sensor Driving Simulation",
+   "title_ko": "RigSplat: 다중 센서 주행 시뮬레이션을 위한 공동 장면 및 장치 정제",
+   "headline": "자율주행 센서 시뮬레이션의 정확도를 높이기 위해 카메라·라이다·레이더의 포즈 오차를 장치 수준에서 공동 정제하는 RigSplat을 개발함.",
+   "points": [
+    "연구 배경·목적: 공개 주행 데이터셋의 기록된 포즈 오차로 인한 재구성 품질 저하를 해결하기 위해 장면, 장치 모션, 센서 마운팅을 동시에 정제하는 시뮬레이터를 제안함.",
+    "방법: PandaSet, Argoverse 2, nuScenes 데이터셋을 활용해 동적 가우스 시뮬레이터인 RigSplat으로 장면과 센서 장치를 공동 최적화함.",
+    "핵심 결과: RigSplat은 최첨단 카메라 재구성 품질을 달성했으며, 사전 학습된 라이다 감지기의 nuScenes 감지 점수가 기존 SplatAD 대비 2.2~9.3점 향상됨."
+   ],
+   "impact": "자율주행 시뮬레이션의 센서 동기화 및 다중 모달(카메라·라이다·레이더) 통합 정밀도를 높여 실증 테스트의 신뢰성을 제고함.",
+   "keywords": [
+    "자율주행",
+    "가우스플래팅",
+    "센서시뮬레이션"
+   ],
+   "level": "실증·임상",
+   "sector": "mobility",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CV)",
+   "core": false,
+   "authors": [
+    "Tung Phan-Minh",
+    "Yunhao Ba",
+    "Hongyu Xu",
+    "Eric M. Wolff",
+    "Benjamin Snyder"
+   ],
+   "url": "https://arxiv.org/abs/2612.17894",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "W7250226481",
+   "title": "Causal online reservoir-based residual model predictive control with actuator-realization-aware allocation for a three-servo flapping-wing aircraft",
+   "title_ko": "3서보 날갯짓 항공기를 위한 액추에이터 인식 할당 기반 인과 온라인 잔차 모델 예측 제어",
+   "headline": "날갯짓 항공기의 제어 성능 향상을 위해 잔차 모델 예측 제어와 액추에이터 인식 할당 기법을 평가함.",
+   "points": [
+    "연구 배경·목적: 3서보 날갯짓 항공기에서 요청된 가상 부하와 액추에이터 기반 공칭 입력을 구분하는 인과 온라인 잔차 모델 예측 제어의 효과를 평가함.",
+    "방법: 8상태 예측기와 진폭-주파수 할당기를 사용해 공칭 역학과 액추에이터 동력을 전파하고, 32상태 순환 리저버로 미해결 가속도를 학습함.",
+    "핵심 결과: 5회의 60초 수치 실험 결과, 웜업 후 잔차 RMS 오차가 4개 채널에서 23.5%~87.4% 감소함."
+   ],
+   "impact": "초소형 비행체 및 생체 모방 항공기의 복잡한 비행 제어 알고리즘 설계를 위한 수치적 프로토타입 성능을 입증함.",
+   "keywords": [
+    "날갯짓항공기",
+    "모델예측제어",
+    "리저버컴퓨팅"
+   ],
+   "level": "기초연구",
+   "sector": "mobility",
+   "score": 6,
+   "hf_upvotes": 0,
+   "venue": "Aircraft Engineering and Aerospace Technology",
+   "core": true,
+   "authors": [
+    "Hui Gao",
+    "Yupeng Jin"
+   ],
+   "url": "https://doi.org/10.1108/aeat-07-2026-0292",
+   "lang": "en",
+   "source": "OpenAlex",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "arxiv:2612.18046",
+   "title": "DraftCAD-Bench: Every DrawingCounts inParametricCADGeneration",
+   "title_ko": "DraftCAD-Bench: 파라메트릭 CAD 생성에서 모든 도면이 중요함",
+   "headline": "공학 도면을 실행 가능한 파라메트릭 CAD 프로그램으로 변환하는 성능을 평가하는 DraftCAD-Bench 벤치마크를 구축함.",
+   "points": [
+    "연구 배경·목적: 엔지니어링 도면을 3차원 부품 생성용 파라메트릭 CAD 코드로 자동 변환하여 산업 디자인 아카이브를 편집 가능하게 만들기 위한 평가 체계를 마련함.",
+    "방법: 11만여 개의 산업용 소스 파일에서 10,000개를 선별하여, 도면과 전문가가 작성한 Python CAD 프로그램(build123d) 및 STEP 형상을 매칭한 9,512개의 검증된 삼중항을 구축함.",
+    "핵심 결과: 평가 대상 시스템 중 최대 3회 시도 후에도 18.0%의 도면은 모든 시스템에서 실패하였으며, 유효 기하학 커버리지와 IoU에서 시스템별 성능 편차가 확인됨."
+   ],
+   "impact": "제조업 및 CAD 자동화 분야에서 엔지니어링 도면의 역설계 및 코드 생성 AI 모델의 실효성 검증 표준을 제공함.",
+   "keywords": [
+    "파라메트릭CAD",
+    "디자인자동화",
+    "벤치마크"
+   ],
+   "level": "응용연구",
+   "sector": "mobility",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Heng Meng",
+    "Zhaoyang Xi",
+    "Liang Wang",
+    "Zekai Xiang",
+    "Qishan Zhang",
+    "Jin Liu"
+   ],
+   "url": "https://arxiv.org/abs/2612.18046",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18241",
+   "title": "A Cycle-Consistent Generative Meta Learning Model Using Limited Data for Intelligent Fault Diagnosis",
+   "title_ko": "제한된 데이터를 활용한 사이클 일관성 생성 메타 학습 모델 기반 지능형 결함 진단",
+   "headline": "소량의 결함 데이터 환경에서 진단 정확도를 높이기 위해 Cycle-GAN과 MAML을 결합한 CycleML-AC 모델을 제안함.",
+   "points": [
+    "연구 배경·목적: 상태 기반 유지보수를 위해 지능형 결함 진단이 도입되고 있으나, 실제 산업 현장의 희귀한 결함 데이터 부족 문제를 해결하기 위함.",
+    "방법: 모델에스토틱 메타러닝(MAML) 프레임워크 내에서 정상 및 결함 샘플 간 변환 태스크를 정의하고, 도메인 일관성 제약을 위한 보조 분류기가 포함된 Cycle-GAN 기반 기본 학습기를 훈련함.",
+    "핵심 결과: 3가지 결함 진단 케이스에서 성능을 검증한 결과, 제안된 CycleML-AC 모델이 기존 결함 진단 방법들보다 우수한 성능을 기록함."
+   ],
+   "impact": "산업 현장의 데이터 희소성 문제를 극복하여 설비 예지보전(PdM) 및 스마트 팩토리의 고장 진단 신뢰성을 향상시킴.",
+   "keywords": [
+    "결함진단",
+    "메타학습",
+    "예지보전"
+   ],
+   "level": "응용연구",
+   "sector": "mobility",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Wenjie Liao",
+    "Like Wu",
+    "Shihui Xu",
+    "Shigeru Fujimura"
+   ],
+   "url": "https://arxiv.org/abs/2612.18241",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18347",
+   "title": "Spatial Operators Converge, Temporal Operators Diverge: A Factorial Study of Representational Identity in Traffic Forecasting",
+   "title_ko": "공간 연산자는 수렴하고 시간 연산자는 발산함: 교통 예측에서 표현 정체성에 관한 요인 연구",
+   "headline": "교통 예측 STGNN 모델에서 공간 연산자보다 시간 연산자가 모델 표현 학습에 미치는 영향이 큼을 밝혀냄.",
+   "points": [
+    "연구 배경·목적: 교통 예측용 시공간 그래프 신경망(STGNN) 연구가 공간 연산자 개선에 집중된 것과 달리, 실제 학습에 기여하는 요소를 요인 분석을 통해 검증함.",
+    "방법: 3개국 5개 도로 네트워크와 100개의 훈련된 모델을 대상으로 공간 슬롯(GCN/GAT)과 시간 슬롯(BiLSTM/Transformer)을 교차 배치하여 표현 변화를 측정함.",
+    "핵심 결과: 모델 간 MAE 오차 차이는 약 1%에 불과했으나, 시간 연산자 교체는 학습된 표현을 초기화 노이즈 수준의 3.4~8.0배 변화시킨 반면 공간 연산자 교체는 미미함."
+   ],
+   "impact": "지능형 교통 시스템(ITS) 구축을 위한 시공간 AI 모델 아키텍처 설계 시 시간 컴포넌트 중심의 자원 재할당 필요성을 제시함.",
+   "keywords": [
+    "교통예측",
+    "그래프신경망",
+    "아키텍처분석"
+   ],
+   "level": "기초연구",
+   "sector": "mobility",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Soban Nasir Lone",
+    "Hamza Begic",
+    "Constantinos Antoniou"
+   ],
+   "url": "https://arxiv.org/abs/2612.18347",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "biorxiv:10.64898/2026.12.08.772393",
+   "title": "Development of a direct-ink-write bioelectronic fabrication platform enabling high-fidelity cortical recordings from human patients",
+   "title_ko": "환자의 고충실도 피질 기록을 가능하게 하는 직접 잉크 쓰기 바이오전자 제조 플랫폼 개발",
+   "headline": "클린룸 없는 3D 프린팅 기반 생체 전자 인터페이스를 통해 8시간 만에 고밀도 피질 전극 제작에 성공함.",
+   "points": [
+    "연구 배경·목적: 기존 임상용 ECoG 어레이는 수작업과 경직된 소재로 인해 공간 해상도와 확장성이 제한되며, 고밀도 연구용 어레이는 제조 비용이 높고 공정이 복잡한 한계가 있어 빠르고 저렴한 맞춤형 제작 플랫폼을 개발하고자 함.",
+    "방법: 폴리이미드 기판, 티타늄 카바이드 MXene 전도성 흔적, 탄성체 PDMS 봉지를 통합한 클린룸 프리 직접 잉크 쓰기(DIW) 프린팅 플랫폼을 구축하여 250 마이크로미터 이하의 다층 소자를 8시간 이내에 제작함.",
+    "핵심 결과: 제작된 전극은 2밀리미터에서 350마이크로미터 범위의 접점에서 낮은 임피던스와 높은 전하 주입 용량을 보였으며, 임상 고압 멸균 후에도 성능이 유지되었고 설치류 생체 내 검증에서 노이즈 없는 피질 기록과 효과적인 자극을 확인시킴."
+   ],
+   "impact": "저비용·고속 맞춤형 뇌-컴퓨터 인터페이스(BCI) 소자 제조 공정 혁신을 통해 신경 수술 및 BCI 상용화를 가속화할 전망임.",
+   "keywords": [
+    "직접 잉크 쓰기",
+    "뇌-컴퓨터 인터페이스",
+    "전기피질γραφ"
+   ],
+   "level": "응용연구",
+   "sector": "bio",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "biorxiv (bioengineering)",
+   "core": false,
+   "authors": [
+    "Averbeck, S. R.",
+    "Garg, R.",
+    "Wang, Z.",
+    "Dong, R.",
+    "Hurwitz, D.",
+    "Aguila, C."
+   ],
+   "url": "https://doi.org/10.64898/2026.12.08.772393",
+   "lang": "en",
+   "source": "biorxiv",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "arxiv:2612.17759",
+   "title": "Diagnosing and Mitigating Uneven Response-Space Recovery in Yeast Gene-Deletion Phenotype Prediction",
+   "title_ko": "효모 유전자 결실 표현형 예측에서 불균일한 응답 공간 복원의 진단 및 완화",
+   "headline": "희소 관측 영역의 예측 오차를 개선하는 RSER 알고리즘을 도입하여 유전자 결실 표현형 예측 성능을 높임.",
+   "points": [
+    "연구 배경·목적: 효모 유전자 결실의 조건별 표현형 예측은 회귀 문제로 다뤄지나, 샘플 평균화 목적 함수는 관측이 적은 중요 영역의 체계적인 예측 실패를 가리게 되므로 이를 진단하고 완화하고자 함.",
+    "방법: 10개의 효모 표현형 데이터셋과 다양한 예측 아키텍처를 분석한 결과 확인된 불균일한 복원 문제를 해결하기 위해, 수치적 응답 공간 커버리지에 따라 최적화 노력을 할당하고 잔차 프로필을 적응적으로 반영하는 RSER(Response-Space Error-Adaptive Reweighting) 기법을 도입함.",
+    "핵심 결과: RSER은 평가된 모든 데이터셋과 백본에서 과소 복원된 소수 샷(few-shot) 응답 영역의 예측 성능을 일관되게 개선함."
+   ],
+   "impact": "기능 유전체학에서 희귀 유전자 변이 및 미측정 섭동의 생물학적 의미 분석 정확도를 향상시킴.",
+   "keywords": [
+    "기능 유전체학",
+    "표현형 예측",
+    "에러 적응형 재가중치"
+   ],
+   "level": "응용연구",
+   "sector": "bio",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Zheng Zheng",
+    "Yuwei Miao",
+    "Jingquan Yan",
+    "Hehuan Ma",
+    "Yuzhi Guo",
+    "Siyuan Zhang"
+   ],
+   "url": "https://arxiv.org/abs/2612.17759",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17854",
+   "title": "Group-wise Geometric Guidance for RFdiffusion",
+   "title_ko": "RFdiffusion을 위한 그룹별 기하학적 유도",
+   "headline": "추론 단계에서 다중 수용체를 동시에 활용하여 호환성이 낮은 표면을 겨냥하는 바인더 설계 방법을 개발함.",
+   "points": [
+    "연구 배경·목적: 기존 단일 수용체용으로 설계된 바인더는 밀접한 상동체와 충돌을 일으킬 수 있어, 재학습 없이 여러 수용체가 단일 RFdiffusion 궤적을 유도하는 추론 시점 방법을 개발하고자 함.",
+    "방법: 부모 수용체로 네트워크를 조건화하고 정렬된 수용체 간의 부드러운 최대값(smooth maximum)을 통해 최소 호환 표면으로 백본 업데이트를 유도하는 그룹별 기하학적 유도 방식을 적용함.",
+    "핵심 결과: BIN1, BIN2, BIN3를 활용한 동시 실행에서 최악의 보조 손실이 26.1% 감소하였으며, AlphaFold3 예측 결과 91.9%(37개 중 34개)의 목표 상태에서 신뢰도 기준을 충족함."
+   ],
+   "impact": "단백질 상동체 간 교차 반응성을 제어하는 정밀한 바이오 제제 및 바인더 디자인 효율을 극대화함.",
+   "keywords": [
+    "RFdiffusion",
+    "단백질 설계",
+    "기하학적 유도"
+   ],
+   "level": "응용연구",
+   "sector": "bio",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Xingyuan Zhang"
+   ],
+   "url": "https://arxiv.org/abs/2612.17854",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17382",
+   "title": "A Multi-Axis Out-of-Distribution Benchmark for Protein Understanding Tasks",
+   "title_ko": "단백질 이해 작업을 위한 다축 분포 외 벤치마크",
+   "headline": "서열·구조·기능의 복합적 분포 외(OOD) 이동에 대한 단백질 언어 모델의 강건성 평가 프레임워크를 제안함.",
+   "points": [
+    "연구 배경·목적: 기존 단백질 모델 벤치마크는 IID 설정이나 단일 OOD 축에 의존하여 실제 응용 환경에서의 복합적 변동에 대한 강건성을 체계적으로 측정하지 못하므로 새로운 벤치마크를 구축하고자 함.",
+    "방법: 10개의 단백질 작업과 24~28개의 OOD 시나리오 플래그를 포함하는 POOR 벤치마크와, 단일 및 다차원 조합 간 일반화 난이도를 비교하는 통합 OOD 평가 지표인 ProDPR을 제안함.",
+    "핵심 결과: 인-분포 성능이 우수하다고 해서 반드시 OOD 강건성이 높지 않으며, 모델 규모와 구조적 귀납 편향이 이동에 따라 상반된 장점을 보이고, 융합된 다축 이동에서는 기존 단일축 평가보다 훨씬 큰 실패가 발생함을 확인함."
+   ],
+   "impact": "실제 바이오 제약 현장의 변이체 예측 등 까다로운 환경에서 신뢰할 수 있는 단백질 AI 모델 선별 기준을 제공함.",
+   "keywords": [
+    "단백질 표현 학습",
+    "분포 외 강건성",
+    "벤치마크"
+   ],
+   "level": "기초연구",
+   "sector": "bio",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (q-bio)",
+   "core": false,
+   "authors": [
+    "Mingqing Wang",
+    "Haomin Wu",
+    "Yaxin Xu",
+    "Shuang Ge",
+    "Athanasios V. Vasilakos",
+    "Yonghong He"
+   ],
+   "url": "https://arxiv.org/abs/2612.17382",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "W4416015470",
+   "title": "The 3D nuclear position and compartmentalization of genes prime their response to mechano-confinement",
+   "title_ko": "유전자의 3차원 핵 내 위치와 구획화가 기계적 구속에 대한 반응을 준비시킴",
+   "headline": "세포의 기계적 구속에 따른 3차원 유전체 재조직화가 유전자 전사의 핵심 조절자임을 밝혀냄.",
+   "points": [
+    "연구 배경·목적: 세포가 기계적 신호에 반응할 때 3차원 유전체 구조를 재조직하여 유전자 발현을 조절하지만, 구속 유도형 3차원 유전체 재조직화와 전사 사이의 연관 메커니즘은 규명되지 않아 이를 분석하고자 함.",
+    "방법: 통제된 세포 구속 실험과 Hi-C 및 전사체(transcriptomic) 분석을 결합하여 일시적 메카노-게놈 반응을 매핑함.",
+    "핵심 결과: 구속은 염색체를 가역적으로 재분배하며, 사전 존재하던 방사형 핵 내 위치로 반응이 예측되는 일시적 발현 클러스터(TEC)를 식별함. 특히 TEC7은 3차원 유전체 구조조정과 NF-κB 핵 전좌를 연결하여 사이토카인 발현을 유도함."
+   ],
+   "impact": "고형암 전이 및 압박 환경에서의 세포 반응 메커니즘을 규명함으로써 기계조절학 기반 질병 치료 연구에 기여함.",
+   "keywords": [
+    "3차원 유전체",
+    "기계적 구속",
+    "전사 조절"
+   ],
+   "level": "기초연구",
+   "sector": "bio",
+   "score": 6,
+   "hf_upvotes": 0,
+   "venue": "Nature Communications",
+   "core": true,
+   "authors": [
+    "Saleh Oshagi",
+    "Oda Hovet",
+    "Andrea Halaburková",
+    "Evdokiia Potolitsyna",
+    "Jonathan Townson",
+    "Fabiana Patalano"
+   ],
+   "url": "https://doi.org/10.1038/s41467-026-81129-9",
+   "lang": "en",
+   "source": "OpenAlex",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "W7251300259",
+   "title": "Molecular chaperones in ferroptosis: proteostatic control of lipid peroxidation and redox signaling",
+   "title_ko": "페로토시스의 분자 샤페론: 지질 과산화 및 산화환원 신호전달의 단백질체학적 조절",
+   "headline": "분자 샤페론이 지질 리모델링과 철 대사를 조절하여 세포 철사멸(ferroptosis) 감수성에 관여함을 규명함.",
+   "points": [
+    "연구 배경·목적: 세포 항산화 방어가 부족할 때 발생하는 철존속성 세포 사멸인 페로토시스에서, 단백질 항상성을 유지하는 분자 샤페론이 지질 과산화 및 소기관 스트레스 인터페이스에서 미치는 영향을 분석하고자 함.",
+    "방법: 기존 문헌을 직접적 샤페론-클라이언트 메커니즘, 경로 수준 섭동, 연관 관찰 등으로 엄격히 분류하는 증거 계층 구조를 활용해 반정량적 문헌 종합을 수행함.",
+    "핵심 결과: 기계론적 연구는 주로 암 분야에 집중되어 있으며, 신장·신경·망막·허혈성 재관류 손상 연구는 상대적으로 제한적임을 확인함. 이에 따라 분자 샤페론은 보편적 신호전달 축이 아니라 이소폼, 구획, 맥락에 의존하는 페로토시스 조절자로 평가됨."
+   ],
+   "impact": "신장 질환, 신경 퇴행성 질환 및 암 치료에서 페로토시스를 표적하는 맞춤형 치료 전략 수립의 이론적 근거를 제공함.",
+   "keywords": [
+    "페로토시스",
+    "분자 샤페론",
+    "지질 과산화"
+   ],
+   "level": "기초연구",
+   "sector": "bio",
+   "score": 6,
+   "hf_upvotes": 0,
+   "venue": "Cell Communication and Signaling",
+   "core": true,
+   "authors": [
+    "Thi Thuy Tien Vo",
+    "Ming-Horng Tsai",
+    "Yung-Li Wang",
+    "Fang-Yu Fan",
+    "Hsin‐Ying Lu",
+    "Sheng‐Wei Feng"
+   ],
+   "url": "https://doi.org/10.1186/s12964-026-03439-1",
+   "lang": "en",
+   "source": "OpenAlex",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "W7250408124",
+   "title": "Temozolomide Polymeric Prodrug Realizes Brain Targeted Delivery of MGMT siRNA to Combat Resistant Glioblastoma",
+   "title_ko": "테모졸로마이드 고분자 전구약물을 통한 MGMT siRNA의 뇌 표적 전달로 저항성 교모세포종 극복",
+   "headline": "TMZ 고분자 전구약물 기반 MGMT siRNA 공동전달로 내성 교모세포종의 중앙 생존 기간 2.2배 연장",
+   "points": [
+    "연구 배경·목적: 교모세포종의 표준 치료제인 TMZ에 대한 내성은 MGMT 과발현에 기인하며, 이를 극복하기 위해 혈액뇌관문(BBB) 투과성이 높은 고분자 전구약물 기반의 siRNA 공동전달 시스템을 개발함.",
+    "방법: PMPC-CPADN 연쇄 이동제를 사용하여 이황화 결합 기반 TMZ 전구약물과 양이온성 Gu를 중합하여 아세틸콜린 모방 고분자 PMPC-P(Gu-TMZ)를 합성하고, 뇌 투과성 및 종양 세포 내 환원 환경에서의 약물 방출 기전을 평가함.",
+    "핵심 결과: in vivo 실험 결과, TMZ 저항성 U251(U251-TR) 교모세포종 이식 모델에서 대조군 대비 중앙 생존 기간이 29일에서 65일로 2.2배 유의미하게 연장됨."
+   ],
+   "impact": "약물 저항성 뇌종양 치료를 위한 가역적 고분자 전구약물 플랫폼의 임상 적용 가능성을 제시함.",
+   "keywords": [
+    "교모세포종",
+    "테모졸로마이드",
+    "고분자 전구약물"
+   ],
+   "level": "응용연구",
+   "sector": "bio",
+   "score": 6,
+   "hf_upvotes": 0,
+   "venue": "ACS Applied Materials & Interfaces",
+   "core": true,
+   "authors": [
+    "Dongya Zhang",
+    "Jianchao Zhu",
+    "Tengfei He",
+    "Qi An",
+    "Yiwen Quan",
+    "Muhammad Ismail"
+   ],
+   "url": "https://doi.org/10.1021/acsami.6c18603",
+   "lang": "en",
+   "source": "OpenAlex",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "W7167902384",
+   "title": "Genetic Dissection of Persiathiacin Biosynthesis Defines Hierarchical P450 Oxidations and Reveals a More Potent Antitubercular Intermediate",
+   "title_ko": "퍼시아티아신 생합성의 유전적 해체를 통한 계층적 P450 산화 작용 규명 및 고효능 항결핵 중간체 발굴",
+   "headline": "퍼시아티아신 생합성 내 P450 효소 기능 규명을 통해 결핵균 활성이 대폭 향상된 중간체 발굴",
+   "points": [
+    "연구 배경·목적: 다제내성 결핵균 및 MRSA에 효능이 있는 폴리글리코실화 티오펩타이드 '퍼시아티아신'의 생합성 유전자 클러스터 내 P450 효소들의 산화적 수정 논리를 규명하고자 함.",
+    "방법: 악티노키네오스포라(Actinokineospora)를 위한 원형질체 기반 유전 시스템을 구축하고, 6개의 P450 효소(PerX, PerV, PerT 등)에 대한 유전자 불활성화 및 대사체 프로파일링을 수행함.",
+    "핵심 결과: ΩperX 돌연변이체가 퍼시아티아신 A(IC50 = 1.5 μg mL-1) 대비 향상된 대결핵균 활성(IC50 = 0.07 μg mL-1)을 가진 중간체를 축적함을 확인함."
+   ],
+   "impact": "천연물 티오펩타이드의 합리적 구조 다변화 및 신규 항생제 개발 기반을 제공함.",
+   "keywords": [
+    "티오펩타이드",
+    "항결핵제",
+    "생합성"
+   ],
+   "level": "기초연구",
+   "sector": "bio",
+   "score": 6,
+   "hf_upvotes": 0,
+   "venue": "ACS Chemical Biology",
+   "core": true,
+   "authors": [
+    "Felaine Anne Sumang",
+    "Maxwell T. Stevens",
+    "Warwick J. Britton",
+    "Jeff Errington",
+    "Yousef Dashti"
+   ],
+   "url": "https://doi.org/10.1021/acschembio.6c00852",
+   "lang": "en",
+   "source": "OpenAlex",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "W7221751622",
+   "title": "Global epidemiology of metabolic dysfunction-associated steatotic liver disease: 2026 update",
+   "title_ko": "대사 기능장애 관련 지방간 질환의 글로벌 역학: 2026 업데이트",
+   "headline": "전 세계 성인의 약 3분의 1이 앓고 있는 MASLD 환자 수가 2050년까지 18억 명에 이를 것으로 전망",
+   "points": [
+    "연구 배경·목적: 다기관 질환인 대사 기능장애 관련 지방간 질환(MASLD)의 증가하는 유병률, 동반 질환, 비인류학적 가이드라인 반영 등 최신 글로벌 역학 데이터를 종합함.",
+    "방법: 글로벌 질병 부담(Global Burden of Disease) 분석 및 관련 보건 총회 결의안을 바탕으로 전 세계적·지역별 유병률, MASH 진행률, 비침습적 진단법 발전 사항을 검토함.",
+    "핵심 결과: 현재 글로벌 성인 인구의 약 3분의 1이 MASLD에환하고 있으며, 2023년 약 13억 명인 환자 수가 2050년에는 약 18억 명에 이를 것으로 추정됨."
+   ],
+   "impact": "MASH 치료제 상용화에 따른 조기 진단 및 환자 스크리닝 시장의 경제적·임상적 당위성을 강화함.",
+   "keywords": [
+    "지방간질환",
+    "역학조사",
+    "만성질환"
+   ],
+   "level": "실증·임상",
+   "sector": "medical",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "World Journal of Gastroenterology",
+   "core": true,
+   "authors": [
+    "Tie Xiao",
+    "Nicholas Chew",
+    "Giovanni Targher",
+    "Christopher D. Byrne",
+    "Gregory Y.H. Lip",
+    "Xiao-Dong Zhou"
+   ],
+   "url": "https://doi.org/10.3748/wjg.127449",
+   "lang": "en",
+   "source": "OpenAlex",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "arxiv:2612.18852",
+   "title": "Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI Interactions",
+   "title_ko": "단발성 안전성을 넘어: 다중 턴 임상 AI 상호작용에서의 프라이버시 및 문서화 경계 평가",
+   "headline": "다중 턴 의료 AI 상호작용 평가 결과 모델별로 44%~64%의 높은 취약점 및 실패율 확인",
+   "points": [
+    "연구 배경·목적: 문서화 및 치료 조율 등 내부 의료 업무에서 언어 모델 사용이 증가함에 따라, 다중 턴 상호작용에서 발생하는 프라이버시 및 정책 제약 위반을 평가할 벤치마크의 부재를 해결하고자 함.",
+    "방법: 10개의 엔터프라이즈 의료 워크플로우와 5가지 실패 모드를 포함하는 495개의 다중 턴 대화로 구성된 합성 벤치마크를 구축하고, GPT-5.4-mini 및 Qwen3-8B를 대상으로 테스트를 진행함.",
+    "핵심 결과: 자동 평가 판정 결과 모델의 전체 실패율이 각각 44%와 64%로 측정되었으며, 평가자 선택에 따라 측정된 실패율이 20%포인트 변동하는 등 숨겨진 취약점이 노출됨."
+   ],
+   "impact": "의료 현장 도입 시 확장된 멀티턴 상호작용에서 발생할 수 있는 AI의 보안 및 프라이버시 리스크 검증 필요성 제기.",
+   "keywords": [
+    "의료AI",
+    "안전성평가",
+    "언어모델"
+   ],
+   "level": "응용연구",
+   "sector": "medical",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.AI)",
+   "core": false,
+   "authors": [
+    "Sarwat Zabeen",
+    "Kayden Jordan"
+   ],
+   "url": "https://arxiv.org/abs/2612.18852",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17860",
+   "title": "CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation",
+   "title_ko": "CHARMED: 약물 추천을 위한 하네스 및 에이전트 기반 검색 조율",
+   "headline": "MIMIC-IV 기반 소형 언어모델 에이전트 파이프라인 적용으로 무효 행동 종료를 0건으로 제거",
+   "points": [
+    "연구 배경·목적: 소형 언어 모델을 활용한 에이전트 기반 약물 추천 시스템의 안정적 액션 실행과 증거 활용을 지원하기 위한 파이프라인 개발이 목적임.",
+    "방법: 소형 모델 계획·선택, 결정론적 실행 제어, 후보 압축을 결합한 EHR 기반 파이프라인(CHARMED)을 개발하고 MIMIC-IV 및 MIMIC-III 데이터셋에서 성능을 평가함.",
+    "핵심 결과: 강력한 하네스 적용 시 Qwen3-1.7B의 후보 리콜이 0.9105에서 0.9565로 향상되었고, 무효 행동으로 인한 종료가 243건에서 0건으로 감소함."
+   ],
+   "impact": "소형 언어 모델의 한계를 극복하는 결정론적 제어와 사후 학습(GRPO)을 통해 의료 AI 에이전트의 실효성 증명.",
+   "keywords": [
+    "약물추천",
+    "소형언어모델",
+    "의료에이전트"
+   ],
+   "level": "응용연구",
+   "sector": "medical",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Kyungkeon Chung",
+    "Hyejin Lee",
+    "Junyoung Park"
+   ],
+   "url": "https://arxiv.org/abs/2612.17860",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18360",
+   "title": "Linking Biological Spatial Progression to Time to Dementia in Alzheimer's Disease",
+   "title_ko": "알츠하이머병에서 생물학적 공간 진행과 치매 발병 시기의 연계",
+   "headline": "초기 스캔의 병리 공간 패턴만으로 알츠하이머병의 치매 발병 위험 예측 가능성 확인",
+   "points": [
+    "연구 배경·목적: 뇌 내 아밀로이드(Aβ)와 타우 단백질의 확산이 알츠하이머병의 임상적 퇴행을 유발하나 기존 네트워크 모델은 치매 진행 시기를 예측하지 못하는 한계가 있어 이를 해결하고자 함.",
+    "방법: 베이스라인 PET 측정값을 초기화된 그래프 기반 상미분 방정식 프레임워크를 사용하여 지역별 Aβ 및 타우 동역학, 뇌 위축, 치매 발병 시기를 공동 모델링함.",
+    "핵심 결과: 모델의 위험도가 Braak 유사 타우 및 기본 모드 Aβ 지형도를 재현하였으며, 최초 스캔 시점의 병리 공간 패턴에 이미 치매 위험이 내포되어 있음을 확인함."
+   ],
+   "impact": "초기 뇌 스캔 데이터만으로 환자별 치매 진행 궤적과 위험도를 정확하게 예측할 수 있는 해석 가능한 진단 모델 제공.",
+   "keywords": [
+    "알츠하이머병",
+    "치매예측",
+    "생체시뮬레이션"
+   ],
+   "level": "응용연구",
+   "sector": "medical",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "David Calhas",
+    "Sara Calhas",
+    "Petroula Proitsi",
+    "Aleksander Sadikov"
+   ],
+   "url": "https://arxiv.org/abs/2612.18360",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18692",
+   "title": "Benchmarking Language Models on Registered Clinical Trial Analyses",
+   "title_ko": "등록된 임상시험 분석을 통한 언어 모델 벤치마킹",
+   "headline": "임상시험 분석 결과 예측에서 프론티어 모델과 베이스라인의 성능이 유사함이 밝혀짐",
+   "points": [
+    "연구 배경·목적: 기존 벤치마ق은 전체 임상시험 성공 여부만을 라벨링하여 큐레이터의 주관이 개입되므로, 레지스트리의 명확한 통계적 분석 결과를 바탕으로 객관적인 모델 평가 벤치마크를 구축하고자 함.",
+    "방법: ClinicalTrials.gov에 게시된 p값이 0.05 미만인 경우 등을 긍정으로 레이블링하고, 2026년에 제출된 테스트셋을 대상으로 프론티어 모델, 미세 조정된 오픈 체크포인트, TF-IDF 부스팅 베이스라인의 성능을 비교함.",
+    "핵심 결과: 25개 모델 중 3개만이 베이스라인을 유의미하게 상회했으며, 중앙값 모델은 베이스라인과 동등한 수준을 기록함. 주요 오류는 유의한 결과를 비유의적으로 오인하는 현상이었음."
+   ],
+   "impact": "임상시험 결과 예측 AI 모델의 실제 효용 검증 시, 레지스트리 데이터 기반의 객관적 벤치마크 도입이 필수적임.",
+   "keywords": [
+    "임상시험",
+    "언어 모델",
+    "벤치마크"
+   ],
+   "level": "응용연구",
+   "sector": "medical",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Denis Sidorenko",
+    "Vladimir Naumov",
+    "Maksim Kuznetsov",
+    "Stefan Pushkov",
+    "Diana Zagirova",
+    "Jianjiu Chen"
+   ],
+   "url": "https://arxiv.org/abs/2612.18692",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18908",
+   "title": "cNODE: A Continuous-Time Neural ODE Transformer for Early Sepsis Prediction",
+   "title_ko": "cNODE: 패혈증 조기 예측을 위한 연속 시간 신경망 ODE Transformer",
+   "headline": "연속 시간 Transformer 모델을 통해 패혈증 예측 정확도가 대폭 향상됨",
+   "points": [
+    "연구 배경·목적: 전자건강기록(EHR)의 임상 시계열 데이터는 누락이 많고 불규칙하게 샘플링되어 조기 패혈증 예측이 어려우므로, 이를 해결하기 위한 새로운 아키텍처를 제안함.",
+    "방법: 결측치를 인식하는 토큰 표현과 신경 상미분방정식(ODE) 기반의 잠재 동역학을 결합한 연속 시간 Transformer 프레임워크를 개발하여 MIMIC-IV ICU 코호트에 적용함.",
+    "핵심 결과: 24시간 예측 시점에서 평균 AUROC 0.753, 평균 AUPRC 0.782를 기록하며 기존 베이스라인 모델들을 상회함."
+   ],
+   "impact": "불규칙한 의료 시계열 데이터 처리 능력이 개선되어 중환자실 패혈증 조기 경보 시스템의 실효성이 높아짐.",
+   "keywords": [
+    "패혈증 예측",
+    "Transformer",
+    "신경망 ODE"
+   ],
+   "level": "응용연구",
+   "sector": "medical",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Yiran Wang",
+    "Jihoon Kim"
+   ],
+   "url": "https://arxiv.org/abs/2612.18908",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17673",
+   "title": "From Patient Journeys to Medical Evidence Graphs - Optimizing Clinical Question Answering with Structured Memory",
+   "title_ko": "환자 여정에서 의료 증거 그래프로: 구조화된 메모리를 통한 임상 질의응답 최적화",
+   "headline": "구조화된 메모리 도입으로 의료 QA 시스템의 답변 속도와 토큰 효율이 대폭 개선됨",
+   "points": [
+    "연구 배경·목적: 비정형 임상 노트에서 환자의 진료 기록을 재구성하는 의료 AI 에이전트의 반복적인 연산과 비효율성을 해결하기 위해 구조화된 메모리 시스템을 추가함.",
+    "방법: 웜업 질문 과정에서 scribe 모드를 실행해 노트, 환자, 코호트 등 4가지 유형의 메모리를 생성하고, 새로운 질문 시 메모리를 우선 참조하는 구조를 구현함.",
+    "핵심 결과: 환자 수준 F1 점수가 0.489에서 0.585로 상승했으며, 중앙값 답변 시간 61% 단축 및 토큰 사용량 63% 절감을 달성함."
+   ],
+   "impact": "의료 데이터 분석 에이전트의 연산 비용 절감과 응답 속도 개선으로 임상 현장 도입 가능성이 커짐.",
+   "keywords": [
+    "의료 질의응답",
+    "구조화된 메모리",
+    "임상 노트"
+   ],
+   "level": "응용연구",
+   "sector": "medical",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CL)",
+   "core": false,
+   "authors": [
+    "Bhargav Shandilya",
+    "Ashkan Jeddi",
+    "Mariyam Amir",
+    "Mohammadmahdi Shokri",
+    "Saman Zarandioon"
+   ],
+   "url": "https://arxiv.org/abs/2612.17673",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18295",
+   "title": "SurgAnon: Out-of-Body Detection in Robotic Surgical Video via Gated Multi-Prompt Text Fusion with Temporal Modeling",
+   "title_ko": "SurgAnon: 게이트된 멀티 프롬프트 텍스트 융합과 시계열 모델링을 활용한 로봇 수술 영상의 신체 외 감지",
+   "headline": "텍스트-비디오 융합 모델을 통해 로봇 수술 영상의 신체 외 구간을 고정밀로 탐지함",
+   "points": [
+    "연구 배경·목적: 수술 영상 비공개화 및 프라이버시 보호를 위해 복강경 카메라가 환자 몸 밖으로 나가는 프레임을 탐지하는 표준화된 평가 프로토콜과 모델을 개발함.",
+    "방법: 15-20분의 저비용 타임스탬프 주석 프로토콜을 도입하고, SurgVLP 시각 임베딩과 게이트된 텍스트 프롬프트를 LSTM과 결합한 GatedTextFusion-LSTM 모델을 제안함.",
+    "핵심 결과: 보유 테스트 셋에서 F1 smooth 0.9849, AP 0.9956을 기록하며 기존 감독 학습 모델들을 능가하고 파라미터 수를 24% 절감함."
+   ],
+   "impact": "수술 영상 프라이버시 보호 자동화 기술의 정확도와 라벨링 효율성이 높아져 의료 영상 AI의 상용화가 촉진됨.",
+   "keywords": [
+    "로봇 수술",
+    "영상 익명화",
+    "시계열 모델링"
+   ],
+   "level": "실증·임상",
+   "sector": "medical",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CV)",
+   "core": false,
+   "authors": [
+    "Suyash Kumar (IIT BHU",
+    "STARS)",
+    "S{\\'e}bastien Frey (CHU Nice",
+    "EPIONE)",
+    "Ezem Sura Ekmekci (EPIONE",
+    "STARS)"
+   ],
+   "url": "https://arxiv.org/abs/2612.18295",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17605",
+   "title": "Physics First Exam: Can Frontier Agents Complete Foundational Physics Experiments?",
+   "title_ko": "물리학 첫 시험: 프론티어 에이전트가 기초 물리학 실험을 완수할 수 있는가?",
+   "headline": "최신 AI 에이전트도 현실적 제약이 있는 실제 물리학 실험의 절반만 완수함",
+   "points": [
+    "연구 배경·목적: 기존 LLM 평가가 이론 문제 해결에 집중된 한계를 극복하고자, 에이전트가 실제 제약 조건 하에서 물리학 실험을 직접 수행할 수 있는지 검증하고자 함.",
+    "방법: 5개 분야 110개의 기초 실험을 시각·물리적 충실도를 갖춘 3D 인터랙티브 실험실(PFE)로 재구성하고, 9개 프론티어 모델 조합의 실험 수행 능력을 평가함.",
+    "핵심 결과: 가장 우수한 GPT-6-Astra 조합도 실험의 50%만 완수했으며, 오픈소스 모델은 모두 12% 미만의 완수율을 보였고 주로 측정 오차 보정에서 실패함."
+   ],
+   "impact": "현재의 AI 에이전트는 이론적 지식에 비해 복잡한 물리적 환경에서의 자율적 실험 수행 능력이 부족함을 시사함.",
+   "keywords": [
+    "물리학 실험",
+    "AI 에이전트",
+    "벤치마크"
+   ],
+   "level": "기초연구",
+   "sector": "physics",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CL)",
+   "core": false,
+   "authors": [
+    "Zhengzhou Cai",
+    "Yuxin Chen",
+    "Jiazhou Xu",
+    "Shugui Liu",
+    "Rui Wang",
+    "Xierui Song"
+   ],
+   "url": "https://arxiv.org/abs/2612.17605",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17488",
+   "title": "Learning from Modular Bits with an Application to Post-Quantum Encryption",
+   "title_ko": "모듈식 비트로부터의 학습과 양자 후 암호화 적용",
+   "headline": "모듈러 비트 학습 문제가 NP-hard임을 증명하고 양자 내성 암호에 적용함",
+   "points": [
+    "연구 배경·목적: 알려진 입력값에 대한 모듈러 곱셈 결과의 단일 비트 관찰을 통해 승수를 찾는 '모듈식 비트 학습(LMB)' 문제의 계산 복잡도를 규명하고 암호학적 안전성을 분석함.",
+    "방법: 다항식 시간 환원을 통해 임의의 효율적인 비트 위치 $i$에 대해 LMB 문제가 최악의 경우 NP-hard임을 증명하고, 이를 활용한 공개키 암호 체계를 구성함.",
+    "핵심 결과: 승수 복원 또는 메시지 비트 예측은 최악의 경우 격자 문제인 GapSVP 문제를 해결하는 것과 같음을 증명함."
+   ],
+   "impact": "차세대 양자 후 암호(PQC) 알고리즘의 안전성 근거를 강화하고 새로운 격자 기반 암호 설계의 이론적 기반을 제공함.",
+   "keywords": [
+    "양자 후 암호",
+    "NP-hard",
+    "격자 암호"
+   ],
+   "level": "기초연구",
+   "sector": "physics",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CR)",
+   "core": false,
+   "authors": [
+    "Rustem Takhanov"
+   ],
+   "url": "https://arxiv.org/abs/2612.17488",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18307",
+   "title": "Harvesting Private Keys at Internet Scale: A Ten Billion Signature Study of Weak Nonces in Digital Signatures",
+   "title_ko": "인터넷 규모의 개인키 수집: 디지털 서명 내 취약한 논스에 관한 100억 건의 서명 연구",
+   "headline": "블록체인 및 보안 프로토콜 내 취약한 논스 취약점을 분석하여 41만여 개의 개인키를 복구함",
+   "points": [
+    "연구 배경·목적: 디지털 서명에서 필수적인 논스의 예측 가능성이나 재사용이 보안에 미치는 위험을 대규모 실제 데이터로 검증하고자 함.",
+    "방법: 블록체인 및 네트워크 보안 프로토콜에서 수집한 100억 개 이상의 ECDSA, Schnorr, EdDSA 서명을 평가함.",
+    "핵심 결과: 66만 달러 상당의 자산을 보유한 410,566개의 개인키를 복구했으며, 특히 비트코인 Taproot 키가 전체 자금의 98%를 차지함을 확인급함."
+   ],
+   "impact": "실제 배포된 암호화 시스템에서 여전히 논스 생성 결함이 존재함을 입증함에 따라, 보안 인프라 점검 및 구현 검증의 중요성이 대두됨.",
+   "keywords": [
+    "디지털 서명",
+    "개인키 복구",
+    "암호화 취약점"
+   ],
+   "level": "응용연구",
+   "sector": "physics",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CR)",
+   "core": false,
+   "authors": [
+    "Samson Umezulike",
+    "Fabian B\\\"aumer",
+    "Sebastian Strasda",
+    "Sebastian Schinzel",
+    "Marcus Brinkmann",
+    "Fabian Ising"
+   ],
+   "url": "https://arxiv.org/abs/2612.18307",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18453",
+   "title": "Removing the Last Trusted Server: Self-Hosted VPNs with Live Post-Quantum Rekeying Through NATs",
+   "title_ko": "마지막 신뢰 서버 제거: NAT 환경에서 실시간 포후 양자 재키잉을 지원하는 자체 호스팅 VPN",
+   "headline": "중앙 서버 없이 양자 암호 저항성과 P2P 연결을 제공하는 개인용 VPN 아키텍처를 개발함",
+   "points": [
+    "연구 배경·목적: 기존 상용 및 메시 VPN이 가지는 중앙 서버 신뢰 모델과 개인정보 노출 문제를 해결하고자 함.",
+    "방법: 계정이나 중앙 서버 없이 파일 또는 코드로 단 1회 페어링하고, WireGuard 터널 내에서 하이브리드 ML-KEM-768/X25519 교환을 통해 2분마다 사전 공유 키를 갱신함.",
+    "핵심 결과: NAT 환경에서 테스트한 결과 재키잉당 0.5ms의 CPU 비용과 2.6kB의 데이터 전송 비용이 소모되며 포스트 퀀텀 보안을 유지함을 측정함."
+   ],
+   "impact": "중앙 집중식 서버 의존도를 제거하고 양자 내성 보안을 제공하여 차세대 프라이버시 인프라 구축에 기여함.",
+   "keywords": [
+    "가상사설망(VPN)",
+    "포스트 퀀텀 암호",
+    "P2P 네트워크"
+   ],
+   "level": "응용연구",
+   "sector": "physics",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CR)",
+   "core": false,
+   "authors": [
+    "Manuel Herrador"
+   ],
+   "url": "https://arxiv.org/abs/2612.18453",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17631",
+   "title": "Hardware-Efficient Recurrent Neural Decoders for Surface Codes: Toward Real-Time FPGA Deployment",
+   "title_ko": "표면 부호를 위한 하드웨어 효율적 순환 신경망 디코더: 실시간 FPGA 배치를 향하여",
+   "headline": "GRU 기반 신경망 디코더를 통해 양자 오류 정정의 논리적 오류 확률을 낮추고 FPGA 실시간 연산을 입증함",
+   "points": [
+    "연구 배경·목적: 실시간 양자 오류 정정을 위해 고전 하드웨어 제약 내에서 작동하는 효율적인 디코더 개발 필요성 대두.",
+    "방법: 회전된 표면 부호에 대해 게이트 순환 유닛(GRU) 기반 신경망 디코더를 시뮬레이션하고 FPGA 합성을 수행함.",
+    "핵심 결과: 단일 기저 Z-메모리 GRU 디코더는 논리적 오류 확률을 14.3~41.8% 줄였으며, 200 MHz에서 추론 지연 시간이 5.44μs로 샷 지속 시간보다 짧음을 확인급함."
+   ],
+   "impact": "양자 컴퓨터의 실시간 오류 정정 하드웨어 구현 가능성을 높여 양자 프로세서의 확장성을 가속화함.",
+   "keywords": [
+    "양자 오류 정정",
+    "신경망 디코더",
+    "FPGA 구현"
+   ],
+   "level": "응용연구",
+   "sector": "physics",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (quant-ph)",
+   "core": false,
+   "authors": [
+    "Karrie Kah Yee Chey",
+    "Giuseppe Di Guglielmo",
+    "Vince Kurtz",
+    "Andy C. Y. Li",
+    "Gabriel N. Perdue"
+   ],
+   "url": "https://arxiv.org/abs/2612.17631",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17633",
+   "title": "Connecting Nonstabilizerness to Problem Hardness in the Quantum Approximate Optimization Algorithm",
+   "title_ko": "양자 근사 최적화 알고리즘에서 비안정성과 문제 난이도의 연결",
+   "headline": "QAOA에서 절차적 난이도와 '매직'으로 불리는 비안정성 간의 명확한 상관관계를 규명함",
+   "points": [
+    "연구 배경·목적: 근사 양자 장치에서 QAOA의 대규모 문제 적용성을 결정하는 양자 자원 요구량의 확장성을 분석하고자 함.",
+    "방법: 최대 만족성 문제를 테스트 케이스로 활용하고 절차 밀도를 조절하여 비안정성(magic)의 동역학과 파울리 스펙트럼 통계를 수치 시뮬레이션함.",
+    "핵심 결과: QAOA에서의 매직 성장은 절차 밀도에 크게 의존하며, 문제의 고전적 난이도와 필요한 양자 자원 사이에 직접적인 연관성이 있음을 밝힘."
+   ],
+   "impact": "양자 알고리즘 설계 시 문제 특성에 따른 자원 최적화 기준을 제시하여 효율적인 양자 연산 활용을 지원함.",
+   "keywords": [
+    "양자 근사 최적화",
+    "비안정성",
+    "양자 자원"
+   ],
+   "level": "기초연구",
+   "sector": "physics",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (quant-ph)",
+   "core": false,
+   "authors": [
+    "Georgios Arapantonis",
+    "Ben Shalom Elhadad",
+    "Gregory Quiroz",
+    "Paraj Titum"
+   ],
+   "url": "https://arxiv.org/abs/2612.17633",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17638",
+   "title": "XOR-SAT and Belief Propagation for Correlation Surfaces in Fault-Tolerant Quantum Circuits",
+   "title_ko": "결함 허용 양자 회로의 상관 표면을 위한 XOR-SAT 및 신뢰 전파",
+   "headline": "XOR-SAT 기반 공식을 통해 대규모 결함 허용 양자 회로의 컴파일 속도를 대폭 향상시킴",
+   "points": [
+    "연구 배경·목적: 표면 부호 격자 수술로 구성된 결함 허용 양자 연산의 논리적 정수성을 증명하는 상관 표면 계산의 효율성 개선.",
+    "방법: ZX-다이어그램을 XOR-SAT 인스턴스로 변환하고, 신뢰 전파(BP) 및 순서 통계 디코딩(OSD) 알고리즘을 상관 표면 컴파일러로 재사용함.",
+    "핵심 결과: BP-OSD는 대규모 다이어그램에서 MaxSAT보다 2배 이상 빠르게 모든 기존 표면을 찾았으며, 10만 개의 스파이더를 가진 회로에서 실시간 컴파일의 실효성을 입증함."
+   ],
+   "impact": "대규모 양자 회로 컴파일의 병목현상을 해결하여 결함 허용 양자 컴퓨팅의 실용적 구현을 앞당김.",
+   "keywords": [
+    "결함 허용 양자 컴퓨팅",
+    "상관 표면",
+    "신뢰 전파"
+   ],
+   "level": "응용연구",
+   "sector": "physics",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (quant-ph)",
+   "core": false,
+   "authors": [
+    "Alexandru Paler",
+    "Ioana Moflic"
+   ],
+   "url": "https://arxiv.org/abs/2612.17638",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17800",
+   "title": "PanDEMonium: Parallel Perturbed Detector Error Models for Fast and Accurate Decoding in Quantum Error Correction",
+   "title_ko": "PanDEMonium: 양자 오류 정정의 빠르고 정확한 디코딩을 위한 병렬 교란된 디텍터 오류 모델",
+   "headline": "디코더 복제와 교란을 통해 신뢰 전파 계열 디코더의 성능과 속도를 대폭 향상시킴",
+   "points": [
+    "연구 배경·목적: 양자 오류 정정 과정에서 오류 누적을 막기 위해 하드웨어 속도를 쫓아가는 고속 클래식 디코더의 필요성 충족.",
+    "방법: 신뢰 전파(BP) 디코더의 수정되지 않은 복사본 여러 개에 각각 시드된 교란을 주어 병렬 실행하는 PanDEMonium 프레임워크를 제안함.",
+    "핵심 결과: 다양한 부호 체계에서 BP의 평균 반복 횟수를 65% 줄이고 논리적 오류율을 7%에서 3%로 낮추었으며, Relay-BP 및 BP+OSD의 반복 횟수도 47~65% 감소시킴."
+   ],
+   "impact": "양자 컴퓨터 하드웨어의 연산 속도에 발맞춘 고효율 실시간 오류 정정 시스템 구축에 기여함.",
+   "keywords": [
+    "양자 오류 정정",
+    "신뢰 전파",
+    "병렬 디코딩"
+   ],
+   "level": "응용연구",
+   "sector": "physics",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (quant-ph)",
+   "core": false,
+   "authors": [
+    "Nicholas S. DiBrita",
+    "Ben Lindenbaum",
+    "Jason Ludmir",
+    "David A. Rom\\'an-Garc\\'ia",
+    "Jack Lange",
+    "Tirthak Patel"
+   ],
+   "url": "https://arxiv.org/abs/2612.17800",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17825",
+   "title": "FourKoopNet: Learning Reusable Representations of Weather Dynamics with Koopman Evolution",
+   "title_ko": "FourKoopNet: 쿱만 전개를 활용한 날씨 동역학 재사용 가능 표현 학습",
+   "headline": "쿱만 이론 기반 기상 모델 FourKoopNet으로 날씨 트렌드를 잠재 공간에 인코딩해 예보와 작업 전이에 활용함.",
+   "points": [
+    "연구 배경·목적: 기존 심층 학습 날씨 모델은 단일 고정 리드 타임으로 학습되어 실제 대기의 연속적 변화 반영과 다른 작업에의 재사용이 어려움. 이에 날씨 트렌드를 잠재 벡터로 유지하고 재사용할 수 있는 모델 개발을 목적으로 함.",
+    "방법: 기존 FourCastNet 모델에 쿱만(Koopman) 이론 기반 레이어를 확장하여 인코더가 지역 날씨 트렌드를 잠재 벡터로 저장하고, 쿱만 전개 레이어가 이를 시간 순으로 이동시킨 뒤 디코더가 예보로 변환하는 구조를 구현함.",
+    "핵심 결과: 중간 시간대 예보에서 FourKoopNet은 기압 및 바람 등 빠르게 변하는 변수에 대해 선형 보간법보다 손실이 적었음. 기후 클래스 지식을 잠재 공간에 전이했을 때 ACC(변칙 상관 계수) 변화가 최대 0.001에 그쳤으나, 단기 리드 타임에서의 ACC는 FourCastNet보다 0.3%~2.1% 낮았음."
+   ],
+   "impact": "날씨 트렌드를 담은 잠재 공간의 재사용 가능성을 입증하여, 기상 예측 외 기후 관련 다양한 태스크로의 확장성 확보에 기여함.",
+   "keywords": [
+    "기상 예측",
+    "쿱만 이론",
+    "잠재 공간"
+   ],
+   "level": "응용연구",
+   "sector": "climate",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Liu Zai",
+    "Iraklis Klampanos"
+   ],
+   "url": "https://arxiv.org/abs/2612.17825",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17974",
+   "title": "A Conditional Diffusion-based Model with Adaptive Transformation Fields for Probabilistic Forecasting",
+   "title_ko": "확률적 예측을 위한 적응형 변환 필드가 적용된 조건부 확산 기반 모델",
+   "headline": "적응형 변환 필드(ATF)를 조건부 확산 모델에 통합하여 공간·시간 데이터의 확률적 예측 성능을 향상시킴.",
+   "points": [
+    "연구 배경·목적: 공간 필드 및 시간 궤적의 확률적 예측은 주변 예측 분포뿐만 아니라 결과 간의 교차 차원 의존성 모델링이 필요하나, 기존 모델은 이들 간의 상호작용 명시적 표현에 한계가 있어 이를 해결하고자 함.",
+    "방법: 입력 종속적 변환을 조건부 확산 모델에 통합하는 적응형 변환 필드(ATF)를 제안함. 개별 보정의 가산적 집계와 잔차 변환을 통한 구성적 통합을 지원하여 고차 상호작용을 표현함.",
+    "핵심 결과: ERA5 데이터셋의 날씨 예보와 METR-LA 데이터셋의 교통 예보 사례 연구에서 평가를 진행한 결과, ATF는 기존 확산 기준 모델 대비 주변 및 결합 확률적 예측 점수를 모두 향상시킴."
+   ],
+   "impact": "구조화된 확률적 예측에서 적응형 변환의 효용성을 입증하여 기상 및 교통 등 복잡한 시공간 데이터 분석의 정확도 제고에 기여함.",
+   "keywords": [
+    "확률적 예측",
+    "확산 모델",
+    "적응형 변환 필드"
+   ],
+   "level": "응용연구",
+   "sector": "climate",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Jiawei Guo",
+    "Meng Zhao"
+   ],
+   "url": "https://arxiv.org/abs/2612.17974",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18392",
+   "title": "Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework",
+   "title_ko": "자율 공중 수색 및 구조를 위한 단안 시점 기반 홍수 깊이 평가: 통합 세분화 및 깊이 추정 프레임워크",
+   "headline": "드론 단안 카메라 영상 기반의 통합 세분화 및 3D 깊이 추정 프레임워크를 개발해 실시간 구조 판단과 경로 계획을 지원함.",
+   "points": [
+    "연구 배경·목적: 홍수 지역 수색 및 구조에서 LiDAR 등 무거운 깊이 센서는 배터리 소모를 가중시켜 비행 시간을 단축하므로, 가벼운 2D 카메라만을 활용해 상대 깊이를 복원하고 자율 경로 계획을 지원하는 프레임워크 개발을 목적으로 함.",
+    "방법: 드론의 이미지 피드만을 사용하여 수해 지역 내 피해자와 사물의 상대 깊이를 복원하는 단안 깊이 추정 기반의 세분화 및 3D 맵핑 프레임워크를 제안함. 홍수, 인간, 차량, 가우스의 4가지 클래스를 세분화하고 상대 높이 통계를 계산함.",
+    "핵심 결과: 오프라인 3D 맵핑을 위한 RF-DETR-Seg-Medium 모델은 인간 클래스에서 51.3%를 포함하여 67.2%의 최고 마스크 mAP@50-95를 달성했으며, YOLO11l-seg 모델은 자율 수색 구조 결정을 위한 실시간 온보드 추론을 가능하게 함."
+   ],
+   "impact": "탑재 하중과 배터리 제약이 큰 재난 구조용 드론에 고효율 실시간 3D 인지 기술을 제공하여 자율주행 구조 임무의 실효성을 높임.",
+   "keywords": [
+    "단안 깊이 추정",
+    "수색 및 구조",
+    "자율주행 드론"
+   ],
+   "level": "응용연구",
+   "sector": "climate",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CV)",
+   "core": false,
+   "authors": [
+    "Zarin Anjum Madhiha",
+    "Antar Mazumder",
+    "Amirul Islam",
+    "Md. Ashraful Alam"
+   ],
+   "url": "https://arxiv.org/abs/2612.18392",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18500",
+   "title": "EO-DINO: Self-Distillation with No Labels for Earth Observation",
+   "title_ko": "EO-DINO: 지구 관측을 위한 무라벨 자기 증류",
+   "headline": "광학 및 레이더 이미지를 모두 지원하는 무라벨 지구 관측 파운데이션 모델 EO-DINO를 개발함.",
+   "points": [
+    "연구 배경·목적: 광학 및 레이더 등 다양한 센서의 이미지를 단일 모델 내에서 처리하고, 별도의 라벨 없이 효과적인 이미지 표현을 학습할 수 있는 지구 관측 파운데이션 모델의 필요성에 따라 연구를 수행함.",
+    "방법: DINO 스타일의 자기 증류를 광학 및 레이더 이미지로 확장하여 공유 비전 인코더와 3개의 경량 센서별 입력 어댑터(동적 하이퍼네트워크, RGB 및 SAR 어댑터)를 결합함. 스케치 등방성 가우스 정규화(SIGReg)와 마스크 패치 예측 목적 함수를 활용해 라벨 없이 학습함.",
+    "핵심 결과: 사전 학습 시 센서 간의 쌍(paired) 취득 없이 다중 스펙트럼 광학, 2중 편파 SAR, 고해상도 RGB 관측을 활용하였으며, 18개의 분류, 세분화, 변화 감지 작업에서 평가 대상 모델 중 최고의 평균 순위를 달성하고 6개 작업에서 선두를 차지함."
+   ],
+   "impact": "다양한 위성 센서 데이터를 통합 처리하는 파운데이션 모델의 성능을 입증하여 위성 영상 분석 및 환경 모니터링 효율성을 극대화함.",
+   "keywords": [
+    "지구 관측",
+    "파운데이션 모델",
+    "자기 증류"
+   ],
+   "level": "응용연구",
+   "sector": "climate",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CV)",
+   "core": false,
+   "authors": [
+    "Gajesh Ladhar",
+    "Shashank Vasisht",
+    "Bharati Khanijo",
+    "Prajwal S",
+    "Rohit Singh"
+   ],
+   "url": "https://arxiv.org/abs/2612.18500",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18889",
+   "title": "MALiBU3D: A Multitask Aerial LiDAR Benchmark for Large-Scale 3D Scene Understanding",
+   "title_ko": "MALiBU3D: 대규모 3D 장면 이해를 위한 멀티태스킹 공중 라이다 벤치마크",
+   "headline": "2,213 km² 면적의 대규모 공중 라이다 벤치마크 MALiBU3D를 구축하고 다양한 3D 아키텍처의 전이 학습 성능을 검증함.",
+   "points": [
+    "연구 배경·목적: 프랑스 전역의 2,213 km² 면적과 595억 개의 라이다 포인트로 구성된 대규모 멀티태스킹 벤치마크를 구축하여, 공중 레이저 스캔(ALS) 파운데이션 모델 학습 및 3D 아키텍처 평가를 수행하고자 함.",
+    "방법: 토지 피복 세분화, 삼림 피복 세분화, 자연 서식지 분포 추정, 도로망 예측, 고도 회귀의 5가지 태스크가 주석으로 포함된 MALiBU3D를 구축하고, 6개의 기존 3D 아키텍처를 벤치마킹하여 지도 멀티태스킹 및 자기 지도 사전 학습의 잠재력을 조사함.",
+    "핵심 결과: 고정된 백본에 대한 단순 선형 프로브가 5개의 외부 데이터셋 전반에서 완전 지도 방식의 SOTA 성능에 근접함을 확인했으며, 주석의 풍부함에도 불구하고 자기 지도 사전 학습이 멀티태스킹 지도학습보다 더 전이 가능한 표현을 산출함을 밝혀냄."
+   ],
+   "impact": "대규모 3D 공간 데이터 학습을 위한 표준화된 벤치마크를 제공하여 자율주행, 도시 3D 모델링, 환경 모니터링 분야의 AI 고도화를 지원함.",
+   "keywords": [
+    "공중 라이다",
+    "3D 장면 이해",
+    "벤치마크"
+   ],
+   "level": "기초연구",
+   "sector": "climate",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CV)",
+   "core": false,
+   "authors": [
+    "Louis Geist",
+    "Elliot Vincent",
+    "Mohamed Ali Chebbi",
+    "Anatol Garioud",
+    "Nicolas Gonthier",
+    "S\\'ebastien Giordano"
+   ],
+   "url": "https://arxiv.org/abs/2612.18889",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17421",
+   "title": "Operational HPC lessons learnt training the Tessera geospatial foundation model series",
+   "title_ko": "Tessera 지구 관측 파운데이션 모델 시리즈 학습 과정에서 얻은 운영 HPC 교훈",
+   "headline": "이질적인 고성능 컴퓨팅(HPC) 환경을 활용해 전 지구 규모의 픽셀 단위 지구 관측 파운데이션 모델 Tessera를 성공적으로 학습함.",
+   "points": [
+    "연구 배경·목적: 위성 시계열 데이터를 연간 임베딩으로 변환하는 전 지구 규모의 픽셀 단위 지구 관측 파운데이션 모델인 Tessera를 대학 연구실 환경에서 대규모 연산 클러스터 없이 다양한 이질적 컴퓨팅 자원을 연계하여 학습한 경험과 교훈을 공유하고자 함.",
+    "방법: 인텔(Dawn), NVIDIA(Isambard), AMD(Vultr) GPU 등 국가, 기관, 클라우드, 상업용 컴퓨팅 할당을 연속적으로 조합하여 대규모 자기 지도 학습을 수행하고, 이질적 시스템 간 데이터 집약적 모델 이동 과정의 성패를 분석함.",
+    "핵심 결과: 위성의 전처리나 모델 추론 반복 없이 생태, 농업, 기상 등 다양한 분야에 활용 가능한 분석 준비 완료 벡터를 생성하는 Tessera 모델 학습을 완수하고, 크로스 제공업체 권장 사항과 에너지 회계 관련 시사점을 도출함."
+   ],
+   "impact": "대학 및 소규모 연구 주체가 이질적인 슈퍼컴퓨팅 자원을 활용해 대형 파운데이션 모델을 구축할 수 있는 실무적 가이드라인을 제시함.",
+   "keywords": [
+    "지구 관측",
+    "고성능 컴퓨팅",
+    "파운데이션 모델"
+   ],
+   "level": "실증·임상",
+   "sector": "climate",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.DC)",
+   "core": false,
+   "authors": [
+    "Zhengpeng Feng",
+    "Mark T. Elvers",
+    "Sadiq Jaffer",
+    "Michael W. Dales",
+    "Malcolm Scott",
+    "Pedro Sousa"
+   ],
+   "url": "https://arxiv.org/abs/2612.17421",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "W7251302094",
+   "title": "Input–output simulation to envision potentials and trade-offs for a net-zero Vietnam by 2050",
+   "title_ko": "2050년 넷제로 베트남의 잠재력과 상충관계 예측을 위한 산업연관 시뮬레이션",
+   "headline": "베트남의 2050년 넷제로 달성을 위해 탄소배출권 거래제(ETS) 도입과 기술 이전의 결합이 필수적임.",
+   "points": [
+    "연구 배경·목적: 2050년 넷제로 목표 달성을 위해 베트남 내에서 도입되는 국내 배출권거래제(ETS)의 거시경제적 영향과 부문별 효과를 정량적으로 분석함.",
+    "방법: 동태적 환경 확장 산업연관(environmentally extended input-output) 프레임워크를 활용하여 탈탄소화 경로와 경제적 결과를 시뮬레이션함.",
+    "핵심 결과: ETS 가격 신호는 온실가스 감축을 유도하나 현재 기술 수준으로는 2050년 절대적 넷제로 달성이 불가능하며, 기술 격차 해소를 위해 R&D와 기술 이전이 필수적임."
+   ],
+   "impact": "베트남 진출 기업은 향후 강화될 탄소배출권 거래제 규제에 대응한 저탄소 공정 전환 및 기술 확보 전략 수립이 필요함.",
+   "keywords": [
+    "베트남 넷제로",
+    "배출권거래제",
+    "산업연관모형"
+   ],
+   "level": "응용연구",
+   "sector": "climate",
+   "score": 5,
+   "hf_upvotes": 0,
+   "venue": "Asia-Pacific Journal of Regional Science",
+   "core": true,
+   "authors": [
+    "Anh Quynh Tang",
+    "Takeshi Mizunoya"
+   ],
+   "url": "https://doi.org/10.1007/s41685-026-00453-6",
+   "lang": "en",
+   "source": "OpenAlex",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "W7250733437",
+   "title": "Power sector decarbonization pathways for environmental sustainability in Indonesia: integrating renewable energy, green hydrogen and carbon pricing toward net-zero 2060",
+   "title_ko": "인도네시아의 환경 지속가능성을 위한 전력 부문 탈탄소화 경로: 2060 넷제로를 향한 재생에너지, 그린 수소, 탄소 가격제 통합",
+   "headline": "인도네시아 전력 부문은 재생에너지와 ETS 결합 시 2060년 거의 배출이 없는 상태에 도달할 수 있음.",
+   "points": [
+    "연구 배경·목적: 석탄 중심의 인도네시아 전력 부문에서 급증하는 전력 수요를 충족하고 탄소를 감축하기 위한 장기 탈탄소화 경로를 평가함.",
+    "방법: LEAP(Low Emissions Analysis Platform) 모델을 활용하여 2025년부터 2060년까지 BAU, 재생에너지 확대(ARED), 그린 수소(GH2), 배출권거래제(ETS) 등 4가지 시나리오를 시뮬레이션함.",
+    "핵심 결과: BAU 시나리오에서 2060년 배출량은 441.9 MtCO2e에 달하나, 누적 ETS 경로 적용 시 전력 부문 배출량은 2.8 MtCO2e로 감소하며 투자 비용은 1조 4,400억 달러로 증가함."
+   ],
+   "impact": "인도네시아 에너지 시장 투자 시 대규모 재생에너지 및 전력망 인프라 확충에 따른 자금 조달 구조와 규제 리스크를 함께 고려해야 함.",
+   "keywords": [
+    "인도네시아 전력",
+    "탈탄소화",
+    "탄소가격제"
+   ],
+   "level": "응용연구",
+   "sector": "climate",
+   "score": 5,
+   "hf_upvotes": 0,
+   "venue": "Management of Environmental Quality An International Journal",
+   "core": true,
+   "authors": [
+    "Prodia Nur Kemala",
+    "Deddy Priatmodjo Koesrindartoto",
+    "Dzikri Firmansyah Hakam"
+   ],
+   "url": "https://doi.org/10.1108/meq-03-2026-0171",
+   "lang": "en",
+   "source": "OpenAlex",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "arxiv:2612.18915",
+   "title": "Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges",
+   "title_ko": "야생의 금융 에이전트: 아키텍처, 평가 및 미해결 과제",
+   "headline": "금융 분야에서 에이전틱 시스템의 구조와 평가 방법론을 분석하고 거버넌스 및 신뢰성 과제를 조명함.",
+   "points": [
+    "연구 배경·목적: 최근 발전하는 AI 에이전트 기술을 금융 도메인에 적용하기 위한 기초 아키텍처와 방법론적 과제를 체계적으로 검토함.",
+    "방법: 현대 에이전틱 시스템의 구조적 패턴을 소개하고, 금융 에이전트 아키텍처, 정량적 금융을 위한 자동화 연구 파이프라인, 라이브 평가 접근법을 분석함.",
+    "핵심 결과: 금융 자율 에이전트의 평가, 신뢰성, 거버넌스, 재현성 및 자율성의 적절한 한계에 관한 주요 미해결 쟁점을 도출함."
+   ],
+   "impact": "금융권 AI 도입 시 모델의 자율성 한계와 거버넌스 체계 구축을 위한 실무적 가이드라인 마련이 요구됨.",
+   "keywords": [
+    "금융 에이전트",
+    "에이전틱 시스템",
+    "인공지능 거버넌스"
+   ],
+   "level": "기초연구",
+   "sector": "econ",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CL)",
+   "core": false,
+   "authors": [
+    "Enrico Santus",
+    "Ioana Baldini"
+   ],
+   "url": "https://arxiv.org/abs/2612.18915",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17923",
+   "title": "Expected Returns and Large Language Models",
+   "title_ko": "기대 수익률과 거대 언어 모델",
+   "headline": "금융 뉴스의 경제적 임베딩을 통해 단기 자산 수익률과 실적 서프라이즈를 예측할 수 있음.",
+   "points": [
+    "연구 배경·목적: 금융 뉴스의 텍스트 데이터를 경제적 임베딩 형태로 변환하여 자산 수익률 예측에 활용할 수 있는지 분석함.",
+    "방법: 유연한 맥락적 표현을 유지하는 기성 임베딩(OSE)과 조건부 응답 확률을 통해 사전 지정된 경제적 속성을 측정하는 정규화 해석 가능 임베딩(RIE)을 개발함.",
+    "핵심 결과: RIE가 측정한 현금흐름 뉴스와 기대치 수정은 익일 수익률과 밀접하며, 실적 발표 시 텍스트 서프라이즈는 공시 후 가격 표류를 예측함."
+   ],
+   "impact": "퀀트 투자 운용사 및 애널리스트는 LLM 기반 뉴스 임베딩을 알파 팩터로 활용하여 단기 예측력을 제고할 수 있음.",
+   "keywords": [
+    "거대 언어 모델",
+    "수익률 예측",
+    "금융 뉴스"
+   ],
+   "level": "응용연구",
+   "sector": "econ",
+   "score": 8,
+   "hf_upvotes": 0,
+   "venue": "arXiv (q-fin)",
+   "core": false,
+   "authors": [
+    "Yifei Chen",
+    "Bryan Kelly",
+    "Dacheng Xiu"
+   ],
+   "url": "https://arxiv.org/abs/2612.17923",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18619",
+   "title": "A Modular Framework for Disruption-Aware Infrastructure Maintenance Planning: Endogenous Project Formation, Counterfactual Service Loss, and Evidence from Copenhagen",
+   "title_ko": "중단 인지형 인프라 유지보수 계획을 위한 모듈식 프레임워크: 내생적 프로젝트 형성, 반사실적 서비스 손실 및 코펜하겐 사례",
+   "headline": "네트워크 인프라 유지보수 시 서비스 중단 비용을 반영하면 최적의 예산 배분 우선순위가 달라짐.",
+   "points": [
+    "연구 배경·목적: 자산 상태와 예산만 고려하던 기존 인프라 유지보수 계획의 한계를 극복하고, 유지보수로 인한 사용자 서비스 중단 손실을 통합한 프레임워크를 제안함.",
+    "방법: 자산 상태 관찰, 프로젝트 생성, 서비스 흐름 분석, 예산 기반 포트폴리오 선택을 연결하는 모듈식 데이터-의사결정 프레임워크를 코펜하겐 도로망에 적용함.",
+    "핵심 결과: 서비스 중단 영향을 회피·반영할 경우 동일한 예산 하에서도 선호되는 유지보수 프로젝트 포트폴리오가 변경됨을 실증함."
+   ],
+   "impact": "스마트시티 및 공공 인프라 운영 기관은 유지보수 계획 수립 시 교통 흐름 및 이용자 손실을 정량화하여 예산 효율성을 높일 수 있음.",
+   "keywords": [
+    "인프라 유지보수",
+    "네트워크 최적화",
+    "모듈식 프레임워크"
+   ],
+   "level": "실증·임상",
+   "sector": "econ",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Duc Trung Hoang",
+    "Gonzalo de Le\\'on",
+    "Dimitrios Papageorgiou",
+    "Roberto Galeazzi",
+    "Asmus Skar Christiansen"
+   ],
+   "url": "https://arxiv.org/abs/2612.18619",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18797",
+   "title": "What Can Machine Learning Learn About Bitcoin's Next-Day Direction?",
+   "title_ko": "머신러닝은 비트코인의 익일 방향성에 대해 무엇을 배울 수 있는가?",
+   "headline": "바이낸스 스팟 데이터 기반 머신러닝의 24시간 비트코인 가격 방향성 예측력은 매우 미약함.",
+   "points": [
+    "연구 배경·목적: 25개의 인과적 가격·변동성·오더플로우 피처를 사용하여 비트코인의 24시간 후 수익률 방향성을 예측하는 모델들의 성능을 검증함.",
+    "방법: 20종의 지도학습 모델과 베이스라인을 2019~2022년 데이터로 튜닝하고 2023~2026년 기간 동안 워크포워드 방식으로 검증함.",
+    "핵심 결과: 테스트 AUC는 0.49~0.54에 그치며 정확도는 최대 52%로, 24시간 예측 신호는 매우 미약하고 복잡한 모델이 단순 모멘텀 규칙보다 우수하지 않음."
+   ],
+   "impact": "암호화폐 단기 트레이딩 봇 개발 시 24시간 단위의 복잡한 머신러닝 예측 모델 의존을 지양하고 단기 시그널에 집중해야 함.",
+   "keywords": [
+    "비트코인 예측",
+    "머신러닝",
+    "암호화폐 퀀트"
+   ],
+   "level": "응용연구",
+   "sector": "econ",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Wirachapong Suwanphibun",
+    "Shivesh Prakash",
+    "Xin Yang Soo"
+   ],
+   "url": "https://arxiv.org/abs/2612.18797",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17500",
+   "title": "Beyond Cryptographic Vulnerability: The Economic Limits of Quantum Attacks on Bitcoin",
+   "title_ko": "암호학적 취약성을 넘어: 비트코인에 대한 양자 공격의 경제적 한계",
+   "headline": "비트코인 양자 공격은 기술적 가능성에도 수익성 한계로 실효성이 낮음",
+   "points": [
+    "연구 배경·목적: 비트코인의 타원곡선 서명을 해독할 수 있는 양자 컴퓨터가 주요 보안 위협으로 간주되는 가운데, 암호학적 역량이 실제 공격으로 이어질 경제적 유인이 존재하는지 경제 모델을 통해 분석함",
+    "방법: 연산 비용, 트랜잭션 가치, 네트워크 확정 지연 시간이 공격 수익성에 미치는 영향을 분석하는 양자 온스펜드 공격 경제 모델을 개발함",
+    "핵심 결과: 비트코인 공급량 전체를 잠재적 보상으로 가정하더라도 정직한 네트워크에서의 수익 창출 가능 시간은 기계 비용 범위에 걸쳐 약 3시간~5시간 반으로 제한됨을 입증함"
+   ],
+   "impact": "암호학적 취약성과 경제적 착취 가능성은 별개이며, 양자 해독 기술 확보가 곧바로 네트워크 공격의 경제적 타당성으로 이어지지 않음을 시사함.",
+   "keywords": [
+    "양자 공격",
+    "비트코인",
+    "경제적 수익성"
+   ],
+   "level": "응용연구",
+   "sector": "econ",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CR)",
+   "core": false,
+   "authors": [
+    "Yan Tao",
+    "Xiaoran Cai",
+    "Yunyu He",
+    "Claudio J. Tessone"
+   ],
+   "url": "https://arxiv.org/abs/2612.17500",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17937",
+   "title": "Beyond Payment Checks: A Security Analysis of Fund Recovery in x402",
+   "title_ko": "지불 검원을 넘어: x402에서의 자금 회수 보안 분석",
+   "headline": "x402 프로토콜의 자금 회수 메커니즘에서 검증과 실제 회수 간의 불일치 확인",
+   "points": [
+    "연구 배경·목적: 소프트웨어 에이전트의 온체인 지불을 지원하는 x402 프로토콜에서 정산 이후의 환불 및 미사용 잔액 반환 등 추가 회수 메커니즘의 보안 취약성을 분석함",
+    "방법: 9개 메커니즘 가족에 속한 28개의 구현 및 서비스 경로를 대상으로 문서, 소스 코드, 교차 실행, 라이브 서비스 상호작용을 통해 회수 의무를 모델링하고 검증함",
+    "핵심 결과: 지불 수준의 검증은 성공하나 회수가 실패하거나 검증되지 않는 4가지 유형(수익자 구속, 준비금 보호, 경로 보존, 귀속 오류)을 식별함"
+   ],
+   "impact": "블록체인 기반 자동 지불 에이전트 서비스 설계 시 정산뿐만 아니라 사후 자금 회수 과정의 무결성 보장이 필수적임을 시사함.",
+   "keywords": [
+    "x402",
+    "자금 회수",
+    "보안 분석"
+   ],
+   "level": "응용연구",
+   "sector": "econ",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CR)",
+   "core": false,
+   "authors": [
+    "Jianyi Zhang",
+    "Jinxu Shi"
+   ],
+   "url": "https://arxiv.org/abs/2612.17937",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18628",
+   "title": "ZOLTRAAK-SC: Adversarial Robustness of ML-Based Detection of Malicious Smart Contracts",
+   "title_ko": "ZOLTRAAK-SC: 악성 스마트 계약 ML 기반 탐지의 적대적 강건성",
+   "headline": "대다수의 악성 스마트 계약 탐지 모델이 바이트코드 변환 기반의 적대적 공격에 취약함",
+   "points": [
+    "연구 배경·목적: 이더리움 상의 악성 스마트 계약을 탐지하는 머신러닝(ML) 탐지기의 적대적 회피 공격에 대한 강건성을 체계적으로 평가함",
+    "방법: 12가지 동작 보존 EVM 바이트코드 변환과 4가지 최적화 전략을 결합한 적대적 평가 프레임워크인 ZOLTRAAK-SC를 개발하여 6개 최첨단 탐지기를 테스트함",
+    "핵심 결과: ZOLTRAAK-SC는 5개 분류 과제 중 4개에서 90% 이상의 계약을 탐지기로부터 회피시켰으며, 폰지 사기의 경우 83~86%를 평균 수십 번의 쿼리 내에 회피함"
+   ],
+   "impact": "보안 검증 없는 기존 머신러닝 기반 스마트 계약 탐지 시스템은 적대적 변조에 매우 취약하므로 추가적인 강건성 강화 조치가 요구됨.",
+   "keywords": [
+    "스마트 계약",
+    "머신러닝 탐지",
+    "적대적 강건성"
+   ],
+   "level": "응용연구",
+   "sector": "econ",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CR)",
+   "core": false,
+   "authors": [
+    "Samy Bettaieb (UCLouvain",
+    "Louvain-la-Neuve",
+    "Belgium)",
+    "Charles-Henry Bertrand Van Ouytsel (UCLouvain",
+    "Louvain-la-Neuve",
+    "Belgium)"
+   ],
+   "url": "https://arxiv.org/abs/2612.18628",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17415",
+   "title": "MFAST-Chain: A Tradability-Screened Expert System for On-Chain Event Trading",
+   "title_ko": "MFAST-Chain: 온체인 이벤트 트레이딩을 위한 거래 가능성 스크리닝 전문가 시스템",
+   "headline": "온체인 DEX 데이터를 활용해 토큰 단기 수익률을 예측하는 트레이딩 전문가 시스템 구축",
+   "points": [
+    "연구 배경·목적: 이더리움 DEX의 고빈도 거래 데이터를 자동화된 트레이딩 결정에 활용하기 위해 유동성 및 참여도 스크리닝을 거치는 전문가 시스템을 개발함",
+    "방법: 2024년 1월부터 2026년 1월까지의 DEX 거래 데이터를 바탕으로 55만여 개의 토큰-시간 관측치를 생성하고 XGBoost 등의 모델로 단기 수익률을 예측함",
+    "핵심 결과: 연대기적 검증 결과 XGBoost 모델은 1시간 목표 예측에서 AUC 0.736, 균형 정확도 0.668을 기록했으며 예측 가치는 1~6시간 구간에 집중됨"
+   ],
+   "impact": "노이가 많은 온체인 고빈도 거래 데이터를 정제하여 실행 가능한 단기 투자 의사결정 지원 시스템으로 전환할 수 있는 가능성을 제시함.",
+   "keywords": [
+    "온체인 트레이딩",
+    "DEX 데이터",
+    "머신러닝 예측"
+   ],
+   "level": "실증·임상",
+   "sector": "econ",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.DC)",
+   "core": false,
+   "authors": [
+    "Kemal Kirtac"
+   ],
+   "url": "https://arxiv.org/abs/2612.17415",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17473",
+   "title": "BIAS-LL: Understanding Bias in Legal Natural Language Processing",
+   "title_ko": "BIAS-LL: 법률 자연어 처리에서의 편향 이해",
+   "headline": "법률 자연어 처리 연구에서 편향 해석의 복잡성을 분석하는 5차원 프레임워크 제안",
+   "points": [
+    "연구 배경·목적: 법률 분야 자연어처리(NLP)에서 발생하는 편향이 의사결정에 미치는 영향을 연구 목표, 기준, 법률 환경과 연계하여 체계적으로 분석함",
+    "방법: 2017년부터 2026년 사이의 32개 연구에 대한 범위 문헌 고찰을 수행하고 편향 특성화, 구현 방법, 평가 등을 연결하는 BIAS-LL 프레임워크를 도입함",
+    "핵심 결과: 기존 연구들이 역사적 참조 라벨에 의존하며 편향 측정 방식이 이질적임을 확인하고, 단순한 과제 성능 향상만으로는 편향 감소나 공정한 법적 처우를 입증할 수 없음을 규명함"
+   ],
+   "impact": "법률 AI 도입 시 단순 성능 지표를 넘어 법적으로 근거가 정의된 편향 평가와 인간-AI 협업 워크플로 구축이 필수적임을 시사함.",
+   "keywords": [
+    "법률 NLP",
+    "AI 편향",
+    "평가 프레임워크"
+   ],
+   "level": "기초연구",
+   "sector": "social",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CL)",
+   "core": false,
+   "authors": [
+    "Xinyu Hu",
+    "Steven H. H. Ding",
+    "Shaocong Xie",
+    "Feifan Li",
+    "Jun Meng"
+   ],
+   "url": "https://arxiv.org/abs/2612.17473",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17475",
+   "title": "Language Reshapes Experiential Learning in Humans and Machines",
+   "title_ko": "언어는 인간과 기계의 경험적 학습을 재구성함",
+   "headline": "자연어 힌트가 인간과 기계의 의사결정 및 학습 경로를 체계적으로 변화시킴",
+   "points": [
+    "연구 배경·목적: 언어를 통한 명시적 지시와 행동을 통한 암묵적 경험이라는 두 가지 지식 습득 경로가 어떻게 상호작용하여 결정을 유도하는지 연구함",
+    "방법: 참가자가 자연어 힌트를 받으며 보상을 얻는 8개의 순차적 의사결정 문제(Instructed Bandit Tasks) 실험을 진행하고 계층적 베이지안 RL 에이전트와 파인튜닝된 언어 모델(Centaur)로 분석함",
+    "핵심 결과: 언어적 힌트가 학습 성과를 향상시키고 선택 경로를 체계적으로 재구성함을 확인했으며, 두 모델 모두 언어가 학습을 돕거나 방해하는 조건을 성공적으로 예측함"
+   ],
+   "impact": "인간과 인공지능의 의사결정 모델링에서 언어적 지시와 경험적 데이터가 결합될 때 학습 메커니즘을 더욱 정교하게 모사할 수 있음을 시사함.",
+   "keywords": [
+    "경험적 학습",
+    "자연어 지시",
+    "인지 모델링"
+   ],
+   "level": "기초연구",
+   "sector": "social",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CL)",
+   "core": false,
+   "authors": [
+    "Ellen Su",
+    "Divya Srinivasan",
+    "Mark K. Ho",
+    "Todd M. Gureckis"
+   ],
+   "url": "https://arxiv.org/abs/2612.17475",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17579",
+   "title": "SMSPsych: Automated Multi-Label Mapping of Psychological Techniques and Factors in SMS Texts",
+   "title_ko": "SMSPsych: SMS 텍스트 내 심리적 기법 및 요인의 자동화된 다중 레이블 매핑",
+   "headline": "소셜 엔지니어링 스미싱 분석을 위해 LLM과 소형 모델을 활용한 심리적 기법 자동 분류 기법을 제안함.",
+   "points": [
+    "연구 배경·목적: 기존 스미싱 방어는 이진 분류에 집중하여 공격자의 인지적·심리적 맥락을 놓치고 있어, SMS 내 공격자의 심리적 기법(PT)과 사용자 심리 요인(PF)을 매핑하는 자동화 방법론 개발을 목적으로 함.",
+    "방법: 3개의 상용 LLM(Claude, GPT, Grok)으로 후보 레이블을 제안하고 인간 검토를 거쳐 2,110개의 SMS 말뭉치를 구축한 뒤, 11개의 소형 매핑 모델(3.8B~9B 생성 모델 및 110M 인코더)을 평가함.",
+    "핵심 결과: 소형 모델들이 SMS의 PT 및 PF 레이블에 대한 다중 레이블 매핑을 효과적으로 지원할 수 있음을 확인하였으나, 정확한 스미싱 탐지 성능 평가는 본 연구 범위에서 제외됨."
+   ],
+   "impact": "사이버 보안 및 피싱 방어 솔루션에서 단순 키워드 차단을 넘어 공격자의 심리적 조작 패턴을 탐지하는 인지 기반 보안 기능 고도화에 기여함.",
+   "keywords": [
+    "스미싱",
+    "심리적 기법",
+    "다중 레이블 매핑"
+   ],
+   "level": "응용연구",
+   "sector": "social",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CL)",
+   "core": false,
+   "authors": [
+    "Seyed Mohammad Sanjari",
+    "Mir Mehedi A. Pritom",
+    "Cori Faklaris"
+   ],
+   "url": "https://arxiv.org/abs/2612.17579",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17771",
+   "title": "Cultural Alignment in Large Language Models: Temporal Shifts and Version Effects Across Languages and Subcultures",
+   "title_ko": "대규모 언어 모델의 문화적 정렬: 언어 및 하위 문화 간의 시간적 변화와 버전 효과",
+   "headline": "GPT 모델군의 문화적 정렬 상태가 모델 버전과 언어에 따라 불안정하게 변화함을 규명함.",
+   "points": [
+    "연구 배경·목적: LLM이 다양한 문화적 맥락과 상호작용하는 가운데, 세계가치조사(WVS) 기반의 문화적 정렬이 시간 경과와 모델 버전, 언어, 지역 하위 문화에 따라 어떻게 달라지는지 검증하고자 함.",
+    "방법: 5개 언어와 10개 지역 하위 문화에서 WVS를 활용하여 GPT-4의 두 시점(2024년 1월, 2025년 9월) 간 변화를 측정하고, GPT-3.5-turbo 및 GPT-5와 비교함.",
+    "핵심 결과: 2024년 1월과 2025년 9월 사이 GPT-4의 인간 응답과의 거리(오차)가 영어(+31%)와 독일어(+46%)에서 증가한 반면, 2025년 9월 기준 GPT-5는 모든 언어에서 GPT-4보다 낮은 거리를 보여 모델 버전별 편차가 큼을 확인."
+   ],
+   "impact": "글로벌 서비스에 LLM을 도입할 때 국가별 문화적 일치도가 버전과 시간에 따라 변동하므로 주기적인 모니터링과 지역화 검증이 필수적임.",
+   "keywords": [
+    "문화적 정렬",
+    "대규모 언어 모델",
+    "세계가치조사"
+   ],
+   "level": "응용연구",
+   "sector": "social",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CL)",
+   "core": false,
+   "authors": [
+    "Tim Schlippe",
+    "Mustafa Tuna",
+    "Baskhad Idrisov",
+    "Kristina Schaaff"
+   ],
+   "url": "https://arxiv.org/abs/2612.17771",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18697",
+   "title": "HAIG: Human--AI Interpretation Gap in Agent Security",
+   "title_ko": "HAIG: 에이전트 보안에서의 인간-AI 해석 격차",
+   "headline": "자연어 기반 AI 에이전트의 권한 범위 모호성으로 인한 인간-AI 해석 격차(HAIG) 개념을 정립함.",
+   "points": [
+    "연구 배경·목적: LLM 기반 AI 에이전트가 자연어를 실행 및 권한 부여 인터페이스로 사용하나, 자연어의 모호성으로 인해 발생하는 보안 취약점을 체계적으로 분석하고자 함.",
+    "방법: 인간이 자연어로 승인했다고 믿는 작업 범위와 AI 에이전트가 승인되었다고 추론하는 범위 간의 차이를 '인간-AI 해석 격차(HAIG)'로 공식화하고, 그 원인과 보안 영향을 분류함.",
+    "핵심 결과: HAIG가 기밀 정보의 과도한 유출, 필수 보안 조치 실패, 의도하지 않은 자원 조작으로 이어진다는 점을 밝히고, 실행 가능한 의도 표현(Executable Intent Representation) 기반의 보안 아키텍처 설계 요구사항을 도출함."
+   ],
+   "impact": "자율형 AI 에이전트를 도입하는 기업 환경에서 자연어 명령에 내재된 권한 남용 위험을 방지하기 위한 보안 아키텍처 설계 기준을 제공함.",
+   "keywords": [
+    "AI 에이전트",
+    "보안",
+    "해석 격차"
+   ],
+   "level": "기초연구",
+   "sector": "social",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CR)",
+   "core": false,
+   "authors": [
+    "Kazumasa Omote"
+   ],
+   "url": "https://arxiv.org/abs/2612.18697",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17816",
+   "title": "Answer likelihood and person-specific recall after a training context change",
+   "title_ko": "훈련 컨텍스트 변화 이후의 답변 가능성 및 인물별 회상",
+   "headline": "더 긴 훈련 컨텍스트가 언어 모델의 인물별 사실 기억에 미치는 영향과 한계를 분석함.",
+   "points": [
+    "연구 배경·목적: 더 긴 훈련 컨텍스트가 언어 모델이 어떤 사실이 누구에게 속하는지(인물별 귀속) 정확히 기억하는 데 도움을 주는지 테스트하고자 함.",
+    "방법: 12M, 353M, 1B 파라미터의 디코더 모델에 가상의 전기를 학습시키고, 초기 훈련 이후 64토큰 또는 256토큰 시퀀스로 컨텍스트 길이를 변경하여 인물별 선호도와 손실(loss) 변화를 측정함.",
+    "핵심 결과: 더 긴 컨텍스트가 정답 손실을 1.8~1.9 비트 낮추지만 이점의 대부분은 다른 사람의 답변에도 적용되었으며, 인물별 선호도 향상은 12M 모델에서는 명확했으나 353M과 1B 모델에서는 불분명함을 확인."
+   ],
+   "impact": "LLM의 컨텍스트 윈도우 확장 및 파인튜닝 시 사실 정보의 정확한 출처 귀속 능력에 대한 구조적 한계와 개선 방향을 제시함.",
+   "keywords": [
+    "언어 모델",
+    "컨텍스트 윈도우",
+    "사실 기억"
+   ],
+   "level": "기초연구",
+   "sector": "social",
+   "score": 6,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Rory Garland"
+   ],
+   "url": "https://arxiv.org/abs/2612.17816",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18335",
+   "title": "PERLE : A Rule-Based Interpretable Approach for Detecting Peer Effects",
+   "title_ko": "PERLE : 동료 효과 탐지를 위한 규칙 기반 해석 가능 접근법",
+   "headline": "사회적 집단 내 동료 효과를 규명하기 위해 1차 논리 규칙 마이닝 기반의 해석 가능한 모델을 제안함.",
+   "points": [
+    "연구 배경·목적: 기존의 선형 평균 모형(linear-in-means model)의 한계를 극복하고, 개인 간의 상호 영향을 설명할 수 있는 새로운 규칙 기반의 동료 효과 탐지 방법론을 개발하고자 함.",
+    "방법: 1차 논리 규칙 마이닝에 맞춤형 언어 편향과 집단 사회 술어를 도입하여 개인별 규칙 속에서 동료 행동을 포착하는 'PERLE'를 설계하고, 소액금융 및 의대생 전공 선택 설문 데이터셋에 적용함.",
+    "핵심 결과: 기존 선형 평균 모형 및 베이스라인 분류기와 비교하여 예측 성능과 동료 효과 포착 능력을 실증 데이터셋을 통해 검증함."
+   ],
+   "impact": "사회과학 및 경제학 분야에서 개인 행동에 미치는 네트워크 효과와 사회적 영향력을 투명하고 해석 가능한 규칙 형태로 분석하는 도구를 제공함.",
+   "keywords": [
+    "동료 효과",
+    "규칙 기반 모델",
+    "사회 네트워크"
+   ],
+   "level": "응용연구",
+   "sector": "social",
+   "score": 6,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Hadhami Elouni (UPN)",
+    "Nathalie Pernelle (UPN)",
+    "C{\\'e}line Rouveirol (UPN)",
+    "Guillaume Santini (UPN)",
+    "No{\\'e}mi Berlin (UPN)"
+   ],
+   "url": "https://arxiv.org/abs/2612.18335",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17869",
+   "title": "Slot-Filling Machines? Type frequency and distributional skewness condition learning of abstract slots in English NPN constructions",
+   "title_ko": "슬롯 채우기 기계? 유형 빈도와 분포 치우침이 영어 NPN 구문 내 추상적 슬롯 학습을 조절함",
+   "headline": "반사실적 사전 훈련을 통해 언어 모델의 오픈 슬롯 구문 생산성에 미치는 빈도와 분포의 영향을 입증함.",
+   "points": [
+    "연구 배경·목적: 영어 NPN(Noun-Preposition-Noun) 구문과 같은 슬롯 채우기 구조에서 학습자가 어떤 단어로 슬롯을 채울지 일반화하는 원리를 규명하고자 함.",
+    "방법: 유형 빈도(슬롯에 들어가는 고유 단어 수), Zipfian 분포(치우침), 간접적 증거 여부를 다르게 조정한 반사실적(counterfactual) 사전 훈련 코퍼스를 구축하고 언어 모델을 학습시켜 테스트함.",
+    "핵심 결과: 슬롯의 생산성 학습에 있어 유형 빈도와 분포의 치우침이 중요한 영향을 미치며, 빈도가 낮은 구문의 경우 간접적 증거도 역할을 한다는 점을 최초로 입증함."
+   ],
+   "impact": "LLM이 언어의 구조적 패턴과 문법적 생산성을 학습하는 데이터 분포의 요건을 밝혀, 고효율 사전 훈련 데이터  curation 전략 수립에 기여함.",
+   "keywords": [
+    "슬롯 채우기 구문",
+    "반사실적 사전 훈련",
+    "언어 모델 생산성"
+   ],
+   "level": "기초연구",
+   "sector": "social",
+   "score": 6,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CL)",
+   "core": false,
+   "authors": [
+    "Wesley Scivetti",
+    "Ethan Gotlieb Wilcox",
+    "Nathan Schneider"
+   ],
+   "url": "https://arxiv.org/abs/2612.17869",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17666",
+   "title": "A Neural Network-based Framework for Non-convex Multistage Stochastic Optimization",
+   "title_ko": "비볼록 다단계 확률적 최적화를 위한 신경망 기반 프레임워크",
+   "headline": "신경망 기반 MSNNP 프레임워크로 대규모 비볼록 다단계 확률적 최적화 문제를 500초 이내에 해결함.",
+   "points": [
+    "기존 방법론은 단계와 시나리오가 증가함에 따라 지수적 복잡도가 증가하며 비볼록 문제에 적용하기 어려움",
+    "비용-투-고 함수 근사 신경망을 단계별 하위 문제의 제약 조건으로 포함하는 학습 기반 최적화 프레임워크(MSNNP) 제안",
+    "볼록 문제에서 기준 대비 0.14% 이내의 목적 함수값을 달성하고, 36단계 비볼록 문제를 500초 미만에 해결"
+   ],
+   "impact": "에너지 시스템 운용 및 자원 배분 등 복잡한 순차적 의사결정 문제에서 연산 한계를 극복하는 실무 최적화 대안 제공.",
+   "keywords": [
+    "다단계 확률적 최적화",
+    "신경망 프로그래밍",
+    "비볼록 최적화"
+   ],
+   "level": "응용연구",
+   "sector": "math",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Ying Yang",
+    "Chenxuanyin Zou",
+    "Tianwei Zhao",
+    "Qiangqiang Mao",
+    "Jiayang Ren",
+    "Yankai Cao"
+   ],
+   "url": "https://arxiv.org/abs/2612.17666",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18287",
+   "title": "Solving PDEs on Spaces of Probability Measures: Applications to HJB and Mean Field Game Master Equations",
+   "title_ko": "확률 측도 공간에서의 편미분방정식 해법: HJB 및 평균 필드 게임 마스터 방정식 응용",
+   "headline": "가우시안 프로세스 방법을 활용해 무한차원 확률 측도 공간의 편미분방정식 수치 해법을 개발함.",
+   "points": [
+    "평균 필드 제어(MFC)와 평균 필드 게임(MFG)의 HJB 및 마스터 방정식은 가치 함수가 무한차원 확률 측도 공간에 정의되어 수치해석이 어려움",
+    "확률 측도 공간에 직접 정의된 영평균 가우시안 프로세스의 사후 평균으로 각 고정 시간의 가치 함수를 근사하고 ODE 시스템 유도",
+    "MFC의 HJB 방정식과 2개의 MFG 마스터 방정식에 적용하여 시간 단계의 적응적 선택과 효율적 평가가 가능함을 입증"
+   ],
+   "impact": "고차원 평균 필드 게임 및 제어 문제의 수치적 분석 효율을 높여 금융 및 경제학적 시스템 모델링에 기여.",
+   "keywords": [
+    "가우시안 프로세스",
+    "확률 측도 공간",
+    "평균 필드 게임"
+   ],
+   "level": "기초연구",
+   "sector": "math",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Xianjin Yang"
+   ],
+   "url": "https://arxiv.org/abs/2612.18287",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18746",
+   "title": "Beyond Multiple Proxies: Bivariate Latent Causal Discovery from Mixed Data",
+   "title_ko": "다중 프락시를 넘어서: 혼합 데이터로부터의 이변량 잠재 인과 발견",
+   "headline": "순서형 이산 매핑이 존재하는 혼합 데이터 환경에서 잠재 인과 방향의 식별 가능성을 이론적으로 입증함.",
+   "points": [
+    "순수 관측 데이터에서 연속 잠재 변수 간 인과 방향 식별은 기존 다중 프락시 조건이 붕괴되는 한계가 있음",
+    "비단사적 인과 기 mécanismes 하에서 관측된 결합 분포에 남는 방향성 비대칭의 식별 가능한 흔적을 활용하는 CAUM 방법론 제안",
+    "관찰 가능한 순위 표현과 구간 기반 오차 수정을 통해 비모수적 인과 발견 프레임워크를 구축하고 성능 우수성 검증"
+   ],
+   "impact": "복잡한 관측 데이터 기반의 인과관계 분석 정확도를 높여 신뢰성 있는 데이터 기반 의사결정 지원.",
+   "keywords": [
+    "인과 발견",
+    "잠재 변수",
+    "혼합 데이터"
+   ],
+   "level": "기초연구",
+   "sector": "math",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Yan Zeng",
+    "Zhiqiang Lai",
+    "Keli Zhou",
+    "Furan Liu",
+    "Feng Xie"
+   ],
+   "url": "https://arxiv.org/abs/2612.18746",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18771",
+   "title": "Resolvent-Preconditioned Conformal Prediction for DeepONet Surrogates of Stochastic Partial Differential Equations under Distribution Shift",
+   "title_ko": "분포 이동 하에서 확률적 편미분방정식의 DeepONet 대리 모델을 위한 레졸벤트 사전조건화 등각 예측",
+   "headline": "물리 잔차 기반 등각 예측 프레임워크를 통해 분포 이동 상황에서도 DeepONet 대리 모델의 예측 신뢰도를 유지함.",
+   "points": [
+    "분포 이동 환경에서 데이터 기반 등각 예측 래퍼는 커버리지가 손실되고 원시 잔차는 고주파 진동을 증폭시킴",
+    "푸아송 레졸벤트를 통해 방정식 잔차를 사전조건화하고 에너지 공간에서의 오차를 추적하는 물리 잔차 프레임워크 제안",
+    "타원형 및 포물선형 벤치마크에서 표준 등각 기준 대비 최대 3.5배 낮은 윙클러(Winkler) 점수를 달성하며 필드 수준 커버리지 유지"
+   ],
+   "impact": "불확실성이 큰 물리 시뮬레이션 및 대리 모델 운영 시 안전성과 예측 신뢰도를 유의미하게 향상.",
+   "keywords": [
+    "DeepONet",
+    "등각 예측",
+    "확률적 편미분방정식"
+   ],
+   "level": "응용연구",
+   "sector": "math",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Huy Hoang Le",
+    "Kim-Anh Nguyen",
+    "Guang Lin"
+   ],
+   "url": "https://arxiv.org/abs/2612.18771",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18781",
+   "title": "Causal Effect Identifiability in Linear Structural Causal Models with Cycles",
+   "title_ko": "순환이 있는 선형 구조적 인과 모델에서의 인과 효과 식별 가능성",
+   "headline": "방향성 순환이 포함된 선형 구조적 인과 모델에서 관측 데이터 기반의 직접 인과 효과 식별 조건을 규명함.",
+   "points": [
+    "기존 인과 효과 식별 연구는 주로 비순환 모델에 집중되어 있어 순환 구조에 대한 분석이 필요함",
+    "독립 비가우스 외생 노이즈를 가진 완전 관측 모델에 대해 전역 식별을 위한 필요충분 그래픽 조건 확립",
+    "잠재 변수가 있는 모델로 확장하여 일반적 식별을 위한 충분 조건을 도출하고, 가우스 모델에서는 단일 순환조차 식별 불가능성을 유발함을 증명"
+   ],
+   "impact": "순환 피드백 루프가 존재하는 복잡한 산업 공정 및 경제 시스템의 인과 분석 신뢰성 제고.",
+   "keywords": [
+    "구조적 인과 모델",
+    "순환 그래프",
+    "인과 효과 식별"
+   ],
+   "level": "기초연구",
+   "sector": "math",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Arefe Boushehrian",
+    "Saber Salehkaleybar",
+    "Negar Kiyavash"
+   ],
+   "url": "https://arxiv.org/abs/2612.18781",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.18959",
+   "title": "Stein-Bregman Transport: A Unified Theory of Diffusion, Inductive Moment Matching and Drifting",
+   "title_ko": "스타인-브레그만 최적 수송: 확산, 귀납적 모멘트 매칭 및 드리프트의 통합 이론",
+   "headline": "스타인-브레그만 최적 수송 프레임워크를 통해 확산 및 생성 모델을 통합하고 CIFAR-10에서 FID 18.3을 달성함.",
+   "points": [
+    "확산 모델, 귀납적 모멘트 매칭(IMM), 드리프트 모델의 공통된 이론적 토대가 부재함",
+    "귀납 지평, 밀도-거듭제곱 지수, 필드 평가 법칙의 3개 좌표를 가진 스타인-브레그만 수송 패밀리 수립",
+    "CIFAR-10 실험에서 보정된 피처 공간 업데이트를 통해 1스텝 FID 18.3을 달성하여 기존 드리프트 모델 대비 성능 개선 확인"
+   ],
+   "impact": "다양한 생성 모델 패러다임을 통합하여 고성능 이미지 생성 및 샘플링 속도 최적화에 기여.",
+   "keywords": [
+    "최적 수송",
+    "확산 모델",
+    "생성 모델"
+   ],
+   "level": "응용연구",
+   "sector": "math",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Rui Wang"
+   ],
+   "url": "https://arxiv.org/abs/2612.18959",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.19029",
+   "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+   "title_ko": "패라고분산 신경 연산자: 비선형 편미분 방정식을 위한 Bony의 활용",
+   "headline": "패라고분산 미적분 기반 신경 연산자 ParaNO로 비선형 PDE 예측 오차를 최대 3.7배 절감함.",
+   "points": [
+    "연구 배경·목적: 과학용 AI에서 복잡한 비선형 상호작용을 엄밀히 해결할 수 있는 신경 연산자 모델 개발",
+    "방법: Bony의 분해를 활용하여 비선형성으로 인한 교차 규모 주파수 상호작용을 학습하는 푸리에 기반 신경 연산자 ParaNO 및 NL6 벤치마크 도입",
+    "핵심 결과: Navier-Stokes에서 기존 최고 성능 대비 23% 향상, The Well 벤치마크에서 각각 13%·22% 개선, NL6 내 5개 PDE에서 오차를 1.6배~3.7배 축소함"
+   ],
+   "impact": "복잡한 물리계 시뮬레이션 및 AI 기반 과학 연구(AI for Science) 분야에서 비선형 PDE 예측 정확도를 높여 엔지니어링 설계 효율성을 제고함.",
+   "keywords": [
+    "신경 연산자",
+    "비선형 PDE",
+    "주파수 상호작용"
+   ],
+   "level": "응용연구",
+   "sector": "math",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.LG)",
+   "core": false,
+   "authors": [
+    "Daniel Sanchez",
+    "Tolga Birdal",
+    "Stefanos Zafeiriou",
+    "Simone Foti",
+    "Massimiliano Esposito"
+   ],
+   "url": "https://arxiv.org/abs/2612.19029",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  },
+  {
+   "id": "arxiv:2612.17492",
+   "title": "What Is Language? An Algebraic Approach to Its Geometry",
+   "title_ko": "언어란 무엇인가: 그 기하학에 대한 대수적 접근",
+   "headline": "추상 기호의 중첩 능력을 기반으로 언어의 기하학과 문장 인식 클래스를 정의함.",
+   "points": [
+    "연구 배경·목적: 인간 언어의 근간이 되는 추상 기호 중첩 인식을 형식화하고 언어의 기하학적 이론 정립",
+    "방법: 중첩과 연산을 허용하는 감마(γ) 공간과 감마 변환을 활용한 그래프 재작성 규칙으로 언어 클래스 정의 및 최소 설명 길이 모델 탐색",
+    "핵심 결과: 동일한 형식주의를 통해 문장 인식, 분해, 문맥을 이용한 암묵적 요소 재구성이 가능함을 확인함"
+   ],
+   "impact": "자연어 처리 및 인공지능 언어 모델의 근본적인 이론적 기반을 강화하는 데 기여함.",
+   "keywords": [
+    "언어 기하학",
+    "감마 공간",
+    "대수적 접근"
+   ],
+   "level": "기초연구",
+   "sector": "math",
+   "score": 7,
+   "hf_upvotes": 0,
+   "venue": "arXiv (cs.CL)",
+   "core": false,
+   "authors": [
+    "Emmanuel Roche"
+   ],
+   "url": "https://arxiv.org/abs/2612.17492",
+   "lang": "en",
+   "source": "arXiv",
+   "date": null
+  }
+ ]
+}
